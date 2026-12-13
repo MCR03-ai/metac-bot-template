@@ -1,0 +1,36 @@
+name: Lead-Engine (Spur B)
+on:
+  workflow_dispatch: {}
+  schedule:
+    - cron: "23 4 * * *"
+permissions:
+  contents: write
+concurrency:
+  group: lead-engine
+  cancel-in-progress: false
+jobs:
+  leads:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Leads suchen und pruefen
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          MIN_REST_USD: "5"
+          MAX_RUN_USD: "0.60"
+        run: python leads/leads.py
+      - name: Ergebnis ins Repo legen
+        run: |
+          git config user.name "lead-engine"
+          git config user.email "actions@users.noreply.github.com"
+          git add leads/out leads/gesehen.tsv
+          git diff --cached --quiet || git commit -m "Lead-Engine: Ergebnis $(date -u +%F)"
+          git pull --rebase --quiet
+          git push
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: lead-engine-rohantworten
+          path: out/
+          retention-days: 7

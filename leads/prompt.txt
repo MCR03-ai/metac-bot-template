@@ -1,0 +1,15 @@
+Search task. Search the live web thoroughly with several different queries. Do not answer from memory.
+
+Goal: find small and mid-sized companies whose product is live and CHARGES MONEY on a public website (subscription, credits, one-time purchase, paid plans with visible prices) and that are small enough that the founder or a tiny team still writes the website, pricing page, FAQ, docs and terms themselves. These are companies where pricing pages, FAQs, terms and docs often contradict each other. A freelance tester wants to contact them.
+
+Wanted:
+- Real, reachable product websites with their own domain and a visible price.
+- Roughly 1 to 50 people. Bootstrapped, indie, seed-stage, agencies' own products, niche B2B tools, paid apps.
+- Based anywhere EXCEPT Germany and the rest of the EU (USA, Canada, UK, Australia, New Zealand, India, Singapore, UAE, Israel, Latin America, Africa and Asia are all fine).
+
+Not wanted: big or well-known companies, open-source projects without a paid plan, products that are free or "pricing coming soon", waitlists, gambling, crypto exchanges, QA/testing vendors, marketplaces and directories themselves, anything with its own bug bounty program.
+
+Follow the search angle below. Use the wording of that angle, then vary it yourself: synonyms, other countries, other niches, other platforms. Prefer companies that are NOT on the first page of the obvious directories. Name only companies you actually found in THIS search.
+
+Answer with one line per company, at least 15 and at most 30 lines, in exactly this form and nothing else:
+LEAD: https://their-domain.com | Product name | visible price (e.g. "$29/mo") | where you found it (URL)

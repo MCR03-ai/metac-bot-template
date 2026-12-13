@@ -1,0 +1,30 @@
+### Launch-Verzeichnisse
+Products launched in the last 30 days on launch directories other than Product Hunt: TinyLaunch, Uneed, Fazier, Microlaunch, Peerlist Launchpad, BetaList, DevHunt, SaaSHub "new", Launching Next, Indie Hackers products, OpenAlternative, There's An AI For That (new, paid). Only ones with a paid plan.
+### Preise gerade geaendert
+Companies that changed their pricing or plans in the last 60 days: blog posts and changelogs titled "new pricing", "pricing update", "introducing our new plans", "we're changing our pricing", "new free plan", "credits are replacing", "annual plans are here". After a pricing change, old numbers usually survive in FAQs, docs and terms.
+### Shopify-Apps
+New or recently updated paid apps in the Shopify App Store (and BigCommerce, Wix, Squarespace, WooCommerce marketplaces) built by small developers, with their own marketing website and pricing page. Search listings sorted by newest and "built for Shopify" newcomers.
+### Browser-Erweiterungen
+Chrome, Edge and Firefox extensions with a paid plan (Pro, Premium, lifetime licence) made by small teams, with their own website. Search "chrome extension" "pricing" "lifetime", "upgrade to pro", extension launch posts on Reddit and X.
+### Frisch finanziert
+Startups that announced a pre-seed or seed round in the last 90 days AND already sell a self-serve product with public prices. Sources: funding news, "we raised", accelerator demo days (Y Combinator, Techstars, Antler, 500 Global), LinkedIn and X announcements.
+### Lifetime-Deals
+Products currently selling lifetime deals or launch discounts: AppSumo new arrivals, PitchGround, DealMirror, StackSocial, RocketHub, "early bird lifetime deal", "founding member price", "launch week 50% off". The deal terms often contradict the main pricing page.
+### Einzelgruender mit Umsatz
+Solo founders and two-person teams who publicly shared revenue in the last 60 days: "hit $1k MRR", "first 100 customers", "crossed $5k MRR", build-in-public posts on X, Indie Hackers, Reddit r/SaaS, r/microsaas, r/EntrepreneurRideAlong, Starter Story. Take the product they sell.
+### Nischen-B2B
+Niche B2B software for one trade or profession, sold online with public prices: software for dentists, salons, gyms, law firms, contractors, landscapers, property managers, tutors, churches, restaurants, veterinarians, driving schools, cleaning companies. Small vendors only, in the USA, Canada, UK, Australia, New Zealand, India, South Africa.
+### KI-Werkzeuge mit Credits
+AI tools that sell credits or tiered plans (image, video, voice, writing, agents, transcription, avatars), launched or relaunched in 2026 by small teams. Credit systems are where homepage, pricing page and FAQ disagree most. Avoid the well-known names.
+### Mobile Apps mit Abo
+Mobile apps (iOS and Android) with subscriptions or one-time unlocks from small studios that also run a marketing website with pricing or FAQ: habit, fitness, language, finance, journaling, parenting, productivity. Sources: new releases, launch posts, "we just launched on the App Store".
+### Vorlagen und digitale Produkte
+Small businesses selling templates, UI kits, boilerplates, courses, Notion systems, plugins or themes from their own site with licences and tiers (personal, team, extended): "SaaS boilerplate" pricing, "Framer template" shop, "WordPress plugin" pro licence, Gumroad or Lemon Squeezy sellers with a real website.
+### Entwickler-Werkzeuge
+Developer tools and APIs from small companies with usage-based or tiered pricing and public docs: monitoring, auth, email, scraping, PDF, search, feature flags, cron, forms, uptime, analytics. Docs, pricing page and terms are written at different times and often disagree on limits.
+### Andere Regionen
+Software and paid web services from small companies outside the usual US bubble that sell in English: India, Pakistan, Bangladesh, Nigeria, Kenya, South Africa, Philippines, Indonesia, Vietnam, Turkey, UAE, Israel, Brazil, Mexico, Argentina. Search local startup media, local launch communities and LinkedIn posts.
+### Vergleichsseiten
+Small SaaS companies that publish "X vs Y" and "alternative to" pages about themselves. Search phrases like "alternative" "vs" together with "our pricing", for niche tools. These comparison pages are often outdated against the company's own pricing page.
+### Neu in Foren
+Founders announcing a paid product in the last 14 days in communities: Hacker News "Show HN" and "Launch HN", Reddit r/SideProject, r/SaaS, r/startups, r/IMadeThis, r/indiehackers, r/AppBusiness, Lobsters, dev.to launch posts, Bluesky and Mastodon indie-dev circles, Discord and Slack launch channels that are publicly indexed.
