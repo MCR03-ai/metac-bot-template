@@ -1,7 +1,7 @@
 # Lead-Engine fuer Spur B: mehrere KIs suchen Firmen mit Bezahlprodukt (wechselnde Suchwinkel),
 # das Skript holt die Seiten selbst (Startseite, Preise, FAQ, AGB, Doku), zieht Kontaktadressen heraus
 # und laesst eine guenstige KI Widersprueche suchen. Jedes Zitat wird gegen den echten Seitentext geprueft.
-# Ergebnis: leads/out/<Datum>.md + .json. Kostenbremsen: MIN_REST_USD (Reserve) und MAX_RUN_USD (je Lauf).
+# Ergebnis: leads/out/<Datum>.md + .json. Kostenbremsen: MIN_REST_USD (Reserve) und MAX_RUN_USD (je Lauf, Standard 0,35 USD).
 import concurrent.futures as cf
 import datetime as dt
 import html as htmlmod
@@ -17,16 +17,16 @@ import urllib.request
 API = "https://openrouter.ai/api/v1"
 KEY = os.environ.get("OPENROUTER_API_KEY", "")
 MIN_REST_USD = float(os.environ.get("MIN_REST_USD", "5"))
-MAX_RUN_USD = float(os.environ.get("MAX_RUN_USD", "0.60"))
+MAX_RUN_USD = float(os.environ.get("MAX_RUN_USD", "0.35"))
 WINKEL_JE_LAUF = int(os.environ.get("WINKEL_JE_LAUF", "3"))
-MAX_KANDIDATEN = int(os.environ.get("MAX_KANDIDATEN", "40"))
+MAX_KANDIDATEN = int(os.environ.get("MAX_KANDIDATEN", "30"))
 D = os.environ.get("LEADS_DIR", "leads")
 
 # Such-KIs: (Modell, Websuche-Plugin noetig?). Nicht verfuegbare werden uebersprungen.
-SUCHER = [("perplexity/sonar-pro", False), ("perplexity/sonar", False),
-          ("deepseek/deepseek-v4.1-flash", True), ("z-ai/glm-5.3", True),
-          ("qwen/qwen4-max", True), ("moonshotai/kimi-k3.1-pro", True)]
-MAX_SUCHER = 4
+# Guenstige zuerst: Perplexity Sonar (eigene Suche) + zwei guenstige Modelle mit Websuche-Plugin.
+SUCHER = [("perplexity/sonar", False), ("deepseek/deepseek-v4.1-flash", True), ("z-ai/glm-5.3", True),
+          ("perplexity/sonar-pro", False), ("qwen/qwen4-max", True), ("moonshotai/kimi-k3.1-pro", True)]
+MAX_SUCHER = int(os.environ.get("MAX_SUCHER", "3"))
 PRUEFER = ["deepseek/deepseek-v4.1-flash", "z-ai/glm-5.3", "qwen/qwen4-max"]
 
 SEITEN_WORTE = ("pricing", "price", "plans", "faq", "terms", "tos", "legal", "refund", "billing",
@@ -58,7 +58,7 @@ def call(path, body=None, timeout=300):
     return json.loads(r.read())
 
 
-def chat(model, prompt, web=False, maxt=6000, results=8):
+def chat(model, prompt, web=False, maxt=4000, results=5):
   """Eine Anfrage, bei Ueberlast einmal wiederholen. Gibt (Text, Kosten) zurueck."""
   body = {"model": model, "messages": [{"role": "user", "content": prompt}], "max_tokens": maxt,
           "reasoning": {"effort": "low"}, "usage": {"include": True}}
@@ -264,8 +264,8 @@ def main():
     sys.exit(f"Abbruch: Restguthaben {rest:.2f} < {MIN_REST_USD} USD")
   vorhanden = {m["id"] for m in call("/models")["data"]}
   sucher = [(m, w) for m, w in SUCHER if m in vorhanden]
-  if any(m == "perplexity/sonar-pro" for m, _ in sucher):
-    sucher = [s for s in sucher if s[0] != "perplexity/sonar"]
+  if any(m == "perplexity/sonar" for m, _ in sucher):
+    sucher = [s for s in sucher if s[0] != "perplexity/sonar-pro"]
   sucher = sucher[:MAX_SUCHER]
   pruefer = next((m for m in PRUEFER if m in vorhanden), None)
   if not sucher or not pruefer:

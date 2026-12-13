@@ -18,7 +18,7 @@ jobs:
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           MIN_REST_USD: "5"
-          MAX_RUN_USD: "0.60"
+          MAX_RUN_USD: "0.35"
         run: python leads/leads.py
       - name: Ergebnis ins Repo legen
         run: |
