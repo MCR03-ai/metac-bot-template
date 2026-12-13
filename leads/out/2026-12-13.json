@@ -1,127 +1,229 @@
 {
  "datum": "2026-12-13",
- "kosten_usd": 0.129,
- "leads": [],
- "ohne_treffer": [
+ "kosten_usd": 0.164,
+ "leads": [
   {
-   "domain": "getspecforge.com",
-   "status": "zu wenig lesbarer Text (evtl. JavaScript-Seite)"
-  },
-  {
-   "domain": "querypigeon.com",
-   "status": "kein Bezahlpreis gefunden"
-  },
-  {
-   "domain": "goaskruss.com",
-   "status": "kein Bezahlpreis gefunden"
-  },
-  {
-   "domain": "orbitkit.io",
-   "status": "kein Bezahlpreis gefunden"
-  },
-  {
-   "domain": "pushmyapp.ai",
-   "status": "kein Bezahlpreis gefunden"
-  },
-  {
-   "domain": "briefwoven.com",
-   "status": "kein belegter Widerspruch"
-  },
-  {
-   "domain": "app.briefwoven.com",
-   "status": "zu wenig lesbarer Text (evtl. JavaScript-Seite)"
-  },
-  {
-   "domain": "hellocommerce.co",
-   "status": "kein Bezahlpreis gefunden"
-  },
-  {
-   "domain": "fledly.app",
-   "status": "kein Bezahlpreis gefunden"
-  },
-  {
-   "domain": "bravostudio.app",
-   "status": "kein Bezahlpreis gefunden"
-  },
-  {
-   "domain": "appdrift.co",
-   "status": "kein Bezahlpreis gefunden"
-  },
-  {
-   "domain": "revenuehog.dev",
-   "status": "kein Bezahlpreis gefunden"
-  },
-  {
-   "domain": "asostudio.app",
-   "status": "kein Bezahlpreis gefunden"
-  },
-  {
-   "domain": "indieappsanta.com",
-   "status": "kein Bezahlpreis gefunden"
-  },
-  {
-   "domain": "devsapp.app",
-   "status": "kein Bezahlpreis gefunden"
-  },
-  {
-   "domain": "gdevelop.io",
-   "status": "kein Bezahlpreis gefunden"
-  },
-  {
-   "domain": "premiumappdrops.com",
-   "status": "kein Bezahlpreis gefunden"
-  },
-  {
-   "domain": "aitoolsguidebook.com",
-   "status": "kein Bezahlpreis gefunden"
-  },
-  {
-   "domain": "emrldlabs.com",
-   "status": "zu wenig lesbarer Text (evtl. JavaScript-Seite)"
-  },
-  {
-   "domain": "nextstepmike.com",
-   "status": "zu wenig lesbarer Text (evtl. JavaScript-Seite)"
-  },
-  {
-   "domain": "boilerplate-stack.com",
-   "status": "kein Bezahlpreis gefunden"
-  },
-  {
-   "domain": "saasboilerplates.dev",
-   "status": "kein Bezahlpreis gefunden"
-  },
-  {
-   "domain": "rocksolidplugins.com",
-   "status": "kein Bezahlpreis gefunden"
-  },
-  {
-   "domain": "printblob.com",
-   "status": "kein Bezahlpreis gefunden"
-  },
-  {
-   "domain": "framer.com",
-   "status": "kein Bezahlpreis gefunden"
-  },
-  {
-   "domain": "bulletproofhandyman.com",
-   "status": "zu wenig lesbarer Text (evtl. JavaScript-Seite)"
-  },
-  {
-   "domain": "lexingtonthemes.com",
-   "status": "kein Bezahlpreis gefunden"
-  },
-  {
-   "domain": "findlocal.community",
-   "status": "kein Bezahlpreis gefunden"
+   "domain": "saasbold.com",
+   "name": "SaaSBold",
+   "preis_hinweis": "$149/One-time",
+   "quelle": "https://saasbold.com/pricing",
+   "gefunden_von": [
+    "sonar [Vorlagen und digitale Produkte]"
+   ],
+   "seiten": [
+    "/",
+    "/docs",
+    "/docs/integrations/i18n",
+    "/pricing",
+    "/refund-policy",
+    "/terms"
+   ],
+   "mails": {
+    "hello@saasbold.com": "/"
+   },
+   "land": "",
+   "firma": "SaaSBold",
+   "preis": "$ 149 /One-time",
+   "bug_bounty": false,
+   "funde": [
+    {
+     "thema": "Next.js version",
+     "seite_a": "/",
+     "zitat_a": "SaasBold updated to Next.js 16.x and Tailwind CSS v4",
+     "seite_b": "/",
+     "zitat_b": "Next.js Built with Next.js 14",
+     "gewicht": "hoch"
+    },
+    {
+     "thema": "Money-back guarantee vs refund exclusions",
+     "seite_a": "/pricing",
+     "zitat_a": "You get a friendly 7 days money back guarantee. Read our Refund Policy here.",
+     "seite_b": "/refund-policy",
+     "zitat_b": "You have had a change of heart and no longer wish to complete the purchase.",
+     "gewicht": "hoch"
+    },
+    {
+     "thema": "Figma file plan availability",
+     "seite_a": "/pricing",
+     "zitat_a": "Figma files are available with Pro and Team plans.",
+     "seite_b": "/pricing",
+     "zitat_b": "Figma Style Guide, Components and Design Source File",
+     "gewicht": "mittel"
+    }
+   ],
+   "status": "LEAD"
   },
   {
    "domain": "indieapis.com",
-   "status": "kein Bezahlpreis gefunden"
+   "name": "IndieAPIs",
+   "preis_hinweis": "$12/mo",
+   "quelle": "https://indieapis.com/pricing",
+   "gefunden_von": [
+    "sonar [Entwickler-Werkzeuge]",
+    "sonar [Entwickler-Werkzeuge]",
+    "sonar [Entwickler-Werkzeuge]",
+    "sonar [Entwickler-Werkzeuge]",
+    "sonar [Entwickler-Werkzeuge]"
+   ],
+   "seiten": [
+    "/",
+    "/docs",
+    "/pricing",
+    "/privacy",
+    "/terms"
+   ],
+   "mails": {
+    "hello@indieapis.com": "/",
+    "abuse@indieapis.com": "/terms"
+   },
+   "land": "",
+   "firma": "ULA SOFT LTD",
+   "preis": "from $9/mo",
+   "bug_bounty": false,
+   "funde": [
+    {
+     "thema": "Free vs Free Trial for VinCode",
+     "seite_a": "/",
+     "zitat_a": "Free 25/mo · from $29/mo",
+     "seite_b": "/pricing",
+     "zitat_b": "Free Trial\nNo card\n$0 /month\n25 calls/mo · 5 req/min",
+     "gewicht": "mittel"
+    },
+    {
+     "thema": "Free vs Free Trial for SoloCatalog",
+     "seite_a": "/",
+     "zitat_a": "Free 100/mo · from $49/mo",
+     "seite_b": "/pricing",
+     "zitat_b": "Free Trial\nNo card\n$0 /month\n100 calls/mo · 5 req/min",
+     "gewicht": "mittel"
+    }
+   ],
+   "status": "LEAD"
+  },
+  {
+   "domain": "saasrock.com",
+   "name": "SaasRock",
+   "preis_hinweis": "$249 usd once",
+   "quelle": "https://saasrock.com/pricing",
+   "gefunden_von": [
+    "sonar [Vorlagen und digitale Produkte]"
+   ],
+   "seiten": [
+    "/",
+    "/docs",
+    "/docs/articles/api",
+    "/docs/articles/cache",
+    "/pricing",
+    "/terms-and-conditions"
+   ],
+   "mails": {
+    "alex@saasrock.com": "/docs"
+   },
+   "land": "us",
+   "firma": "SaasRock",
+   "preis": "$ 249 usd once",
+   "bug_bounty": false,
+   "funde": [
+    {
+     "thema": "Refund rules",
+     "seite_a": "/terms-and-conditions",
+     "zitat_a": "no refunds or credits will be provided under any circumstances.",
+     "seite_b": "/terms-and-conditions",
+     "zitat_b": "any fees paid may be refunded at our discretion",
+     "gewicht": "hoch"
+    }
+   ],
+   "status": "LEAD"
+  }
+ ],
+ "ohne_treffer": [
+  {
+   "domain": "saaspick.dev",
+   "status": "kein belegter Widerspruch"
+  },
+  {
+   "domain": "goaskruss.com",
+   "status": "kein belegter Widerspruch"
+  },
+  {
+   "domain": "softwaregrowth.io",
+   "status": "zu wenig lesbarer Text (evtl. JavaScript-Seite)"
+  },
+  {
+   "domain": "supastarter.dev",
+   "status": "nicht geprueft (Pruef-KI ohne lesbare Antwort)"
+  },
+  {
+   "domain": "querypigeon.com",
+   "status": "nicht geprueft (Pruef-KI ohne lesbare Antwort)"
+  },
+  {
+   "domain": "mintlify.com",
+   "status": "nicht geprueft (Pruef-KI ohne lesbare Antwort)"
+  },
+  {
+   "domain": "octri.dev",
+   "status": "nicht geprueft (Pruef-KI ohne lesbare Antwort)"
+  },
+  {
+   "domain": "boilerplate-stack.com",
+   "status": "EU/Deutschland (France)"
+  },
+  {
+   "domain": "usedeploy.dev",
+   "status": "nicht geprueft (Pruef-KI ohne lesbare Antwort)"
+  },
+  {
+   "domain": "once-ui.com",
+   "status": "nicht geprueft (Pruef-KI ohne lesbare Antwort)"
+  },
+  {
+   "domain": "themes.dev",
+   "status": "nicht geprueft (Pruef-KI ohne lesbare Antwort)"
+  },
+  {
+   "domain": "frontiertemplates.com",
+   "status": "nicht geprueft (Pruef-KI ohne lesbare Antwort)"
+  },
+  {
+   "domain": "nextsteplogic.com",
+   "status": "nicht geprueft (Pruef-KI ohne lesbare Antwort)"
+  },
+  {
+   "domain": "clapat-templates.com",
+   "status": "EU/Deutschland (Romania)"
+  },
+  {
+   "domain": "developerhub.io",
+   "status": "kein belegter Widerspruch"
+  },
+  {
+   "domain": "jamdesk.com",
+   "status": "nicht geprueft (Pruef-KI ohne lesbare Antwort)"
   },
   {
    "domain": "aiscoreboard.app",
-   "status": "kein Bezahlpreis gefunden"
+   "status": "nicht geprueft (Pruef-KI ohne lesbare Antwort)"
+  },
+  {
+   "domain": "indierouter.ai",
+   "status": "nicht geprueft (Pruef-KI ohne lesbare Antwort)"
+  },
+  {
+   "domain": "indiechains.com",
+   "status": "nicht geprueft (Pruef-KI ohne lesbare Antwort)"
+  },
+  {
+   "domain": "powabase.ai",
+   "status": "nicht geprueft (Pruef-KI ohne lesbare Antwort)"
+  },
+  {
+   "domain": "miosa.ai",
+   "status": "nicht geprueft (Pruef-KI ohne lesbare Antwort)"
+  },
+  {
+   "domain": "hellocommerce.co",
+   "status": "Fund, aber keine Kontaktadresse"
   }
  ]
 }
