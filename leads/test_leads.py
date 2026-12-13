@@ -31,4 +31,11 @@ lead = L.pruefe({"domain": "acme.io", "name": "Acme"}, "m", "auftrag")
 assert lead["status"] == "LEAD" and len(lead["funde"]) == 1 and lead["mails"] == {"founder@acme.io": "/terms"}, lead
 L.chat = lambda *a, **k: (antwort.replace('"USA"', '"Germany"'), 0.0)
 assert L.pruefe({"domain": "acme.io", "name": "Acme"}, "m", "a")["status"].startswith("EU")
+kaputt = '{"firma": "A \\"B\\" Inc", "land": "USA", "preis": "$9/mo", "bug_bounty": false, "funde": [{"thema": "t", "seite_a": "/", "zitat_a": "one two three four", "seite_b": "/p", "zitat_b": "five six seven eight"}, {"thema": "abgeschn'
+r = L.json_aus(kaputt)
+assert r["firma"] == 'A "B" Inc' and r["land"] == "USA" and len(r["funde"]) == 1, r
+assert L.json_aus("") == {} and L.json_aus("kein json") == {}
+antworten = iter([("", 0.0), (antwort, 0.001)])
+L.chat = lambda *a, **k: next(antworten)
+assert L.pruefe({"domain": "acme.io", "name": "Acme"}, ["m1", "m2"], "a")["status"] == "LEAD"
 print("alle Tests ok")

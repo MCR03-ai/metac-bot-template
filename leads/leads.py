@@ -182,12 +182,30 @@ def leads_aus_antwort(text):
 
 def json_aus(text):
   m = re.search(r"\{.*\}", text, flags=re.S)
-  if not m:
+  if m:
+    try:
+      return json.loads(m.group(0))
+    except Exception:
+      pass
+  # Abgeschnittene oder leicht kaputte Antwort: Kopf-Felder und vollstaendige Fund-Objekte einzeln retten
+  d = {}
+  for feld in ("firma", "land", "preis"):
+    f = re.search(r'"%s"\s*:\s*"((?:[^"\\]|\\.)*)"' % feld, text)
+    if f:
+      try:
+        d[feld] = json.loads('"' + f.group(1) + '"')
+      except Exception:
+        d[feld] = f.group(1)
+  if not d:
     return {}
-  try:
-    return json.loads(m.group(0))
-  except Exception:
-    return {}
+  d["bug_bounty"] = bool(re.search(r'"bug_bounty"\s*:\s*true', text))
+  d["funde"] = []
+  for obj in re.findall(r'\{[^{}]*"zitat_a"[^{}]*\}', text, flags=re.S):
+    try:
+      d["funde"].append(json.loads(obj))
+    except Exception:
+      pass
+  return d
 
 
 def sammle_seiten(dom):
@@ -221,9 +239,13 @@ def pruefe(lead, modell, auftrag):
     lead["status"] = "zu wenig lesbarer Text (evtl. JavaScript-Seite)"
     return lead
   block = "\n\n".join(f"=== SEITE {p} ===\n{t}" for p, t in seiten.items())
-  antwort, c = chat(modell, auftrag + "\n\n" + block, maxt=6000)
-  kosten += c
-  d = json_aus(antwort)
+  d, antwort = {}, ""
+  for m in (modell if isinstance(modell, (list, tuple)) else [modell])[:2]:  # leere Antwort -> naechste Pruef-KI
+    antwort, c = chat(m, auftrag + "\n\n" + block, maxt=6000)
+    kosten += c
+    d = json_aus(antwort)
+    if d:
+      break
   if not d:
     lead["status"] = "nicht geprueft (Pruef-KI ohne lesbare Antwort)"
     print(f"  {lead['domain']}: Pruef-KI ohne JSON, Antwort beginnt: {antwort[:160]!r}", flush=True)
@@ -275,7 +297,7 @@ def main():
   if any(m == "perplexity/sonar" for m, _ in sucher):
     sucher = [s for s in sucher if s[0] != "perplexity/sonar-pro"]
   sucher = sucher[:MAX_SUCHER]
-  pruefer = next((m for m in PRUEFER if m in vorhanden), None)
+  pruefer = [m for m in PRUEFER if m in vorhanden]
   if not sucher or not pruefer:
     sys.exit("Abbruch: keine der eingetragenen KIs ist bei OpenRouter verfuegbar")
 
