@@ -14,12 +14,19 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-API = "https://openrouter.ai/api/v1"
-KEY = os.environ.get("OPENROUTER_API_KEY", "")
+# MODUS=cloud: OpenRouter (Websuche ueber die KIs). MODUS=lokal: eigenes Sprachmodell ueber eine
+# OpenAI-kompatible Schnittstelle (Ollama, llama.cpp-Server, LM Studio) + eigene Suchmaschine SearXNG.
+MODUS = os.environ.get("MODUS", "cloud")
+LOKAL = MODUS == "lokal"
+API = os.environ.get("LLM_BASE", "http://localhost:11434/v1" if LOKAL else "https://openrouter.ai/api/v1")
+KEY = os.environ.get("OPENROUTER_API_KEY", "") or os.environ.get("LLM_KEY", "lokal")
+LOKAL_MODELL = os.environ.get("LOKAL_MODELL", "qwen3:14b")
+SEARXNG = os.environ.get("SEARXNG_URL", "http://localhost:8888")
+SUCHEN_JE_WINKEL = int(os.environ.get("SUCHEN_JE_WINKEL", "8"))
 MIN_REST_USD = float(os.environ.get("MIN_REST_USD", "5"))
 MAX_RUN_USD = float(os.environ.get("MAX_RUN_USD", "0.35"))
-WINKEL_JE_LAUF = int(os.environ.get("WINKEL_JE_LAUF", "3"))
-MAX_KANDIDATEN = int(os.environ.get("MAX_KANDIDATEN", "30"))
+WINKEL_JE_LAUF = int(os.environ.get("WINKEL_JE_LAUF", "15" if os.environ.get("MODUS") == "lokal" else "3"))
+MAX_KANDIDATEN = int(os.environ.get("MAX_KANDIDATEN", "300" if os.environ.get("MODUS") == "lokal" else "30"))
 D = os.environ.get("LEADS_DIR", "leads")
 
 # Such-KIs: (Modell, Websuche-Plugin noetig?). Nicht verfuegbare werden uebersprungen.
@@ -62,13 +69,17 @@ def chat(model, prompt, web=False, maxt=4000, results=5):
   """Eine Anfrage, bei Ueberlast einmal wiederholen. Gibt (Text, Kosten) zurueck."""
   body = {"model": model, "messages": [{"role": "user", "content": prompt}], "max_tokens": maxt,
           "reasoning": {"effort": "low"}, "usage": {"include": True}}
-  if web:
+  if LOKAL:
+    body = {"model": model, "messages": [{"role": "user", "content": prompt}], "max_tokens": maxt,
+            "temperature": 0.2}
+  elif web:
     body["plugins"] = [{"id": "web", "max_results": results}]
   for versuch in range(2):
     try:
-      r = call("/chat/completions", body)
+      r = call("/chat/completions", body, timeout=1800 if LOKAL else 300)
       msg = (r.get("choices") or [{}])[0].get("message") or {}
-      return (msg.get("content") or "").strip(), float((r.get("usage") or {}).get("cost", 0) or 0)
+      text = re.sub(r"(?s)<think>.*?</think>", "", msg.get("content") or "").strip()  # Denkteil lokaler Modelle
+      return text, float((r.get("usage") or {}).get("cost", 0) or 0)
     except urllib.error.HTTPError as e:
       if (e.code == 429 or e.code >= 500) and versuch == 0:
         time.sleep(20)
@@ -77,6 +88,40 @@ def chat(model, prompt, web=False, maxt=4000, results=5):
     except Exception as e:
       return f"FEHLER {str(e)[:200]}", 0.0
   return "", 0.0
+
+
+# ---------- Lokale Suche (SearXNG) ----------
+
+def searx(frage, seite=1):
+  q = urllib.parse.urlencode({"q": frage, "format": "json", "pageno": seite})
+  try:
+    with urllib.request.urlopen(f"{SEARXNG}/search?{q}", timeout=40) as r:
+      return json.loads(r.read()).get("results") or []
+  except Exception as e:
+    print(f"  SearXNG-Fehler bei {frage!r}: {e}", flush=True)
+    return []
+
+
+def lokale_suche(modell, basis, winkel_text):
+  """Wie eine Such-KI: Anfragen ausdenken, mit SearXNG suchen, aus Titeln/Ausschnitten LEAD-Zeilen machen."""
+  anfragen_text, _ = chat(modell, "Write " + str(SUCHEN_JE_WINKEL) + " different web search queries (English, "
+                          "varied wording, some very specific, some unusual) for this research angle. One query per line, "
+                          "no numbering, no quotes around the whole line.\n\nAngle: " + winkel_text, maxt=800)
+  anfragen = [re.sub(r"^\s*(\d+[.)]|[-*\u2022])\s*", "", z).strip().strip('"') for z in anfragen_text.splitlines()]
+  anfragen = [z for z in anfragen if len(z) > 6][:SUCHEN_JE_WINKEL]
+  treffer, gesehen = [], set()
+  for a in anfragen:
+    for t in searx(a)[:10]:
+      u = t.get("url") or ""
+      if u and u not in gesehen:
+        gesehen.add(u)
+        treffer.append(f"- {t.get('title', '')} | {u} | {(t.get('content') or '')[:300]}")
+  if not treffer:
+    return "", 0.0
+  block = "\n".join(treffer[:120])
+  return chat(modell, basis + "\n\nYou cannot browse. Instead, here are web search results for the angle '"
+              + winkel_text[:300] + "'. Use ONLY these results. A result may be the company itself or a list/article "
+              "that names companies; take the company's own domain.\n\n" + block, maxt=3000)
 
 
 # ---------- Seiten holen und auslesen ----------
@@ -287,19 +332,23 @@ def pruefe(lead, modell, auftrag):
 
 def main():
   global kosten
-  d = call("/credits")["data"]
-  rest = float(d["total_credits"]) - float(d["total_usage"])
-  print(f"Restguthaben {rest:.2f} USD", flush=True)
-  if rest < MIN_REST_USD:
-    sys.exit(f"Abbruch: Restguthaben {rest:.2f} < {MIN_REST_USD} USD")
-  vorhanden = {m["id"] for m in call("/models")["data"]}
-  sucher = [(m, w) for m, w in SUCHER if m in vorhanden]
-  if any(m == "perplexity/sonar" for m, _ in sucher):
-    sucher = [s for s in sucher if s[0] != "perplexity/sonar-pro"]
-  sucher = sucher[:MAX_SUCHER]
-  pruefer = [m for m in PRUEFER if m in vorhanden]
-  if not sucher or not pruefer:
-    sys.exit("Abbruch: keine der eingetragenen KIs ist bei OpenRouter verfuegbar")
+  if LOKAL:
+    sucher, pruefer = [(LOKAL_MODELL, False)], [LOKAL_MODELL]
+    print(f"Lokaler Modus: Modell {LOKAL_MODELL} ueber {API}, Suche ueber {SEARXNG}", flush=True)
+  else:
+    d = call("/credits")["data"]
+    rest = float(d["total_credits"]) - float(d["total_usage"])
+    print(f"Restguthaben {rest:.2f} USD", flush=True)
+    if rest < MIN_REST_USD:
+      sys.exit(f"Abbruch: Restguthaben {rest:.2f} < {MIN_REST_USD} USD")
+    vorhanden = {m["id"] for m in call("/models")["data"]}
+    sucher = [(m, w) for m, w in SUCHER if m in vorhanden]
+    if any(m == "perplexity/sonar" for m, _ in sucher):
+      sucher = [s for s in sucher if s[0] != "perplexity/sonar-pro"]
+    sucher = sucher[:MAX_SUCHER]
+    pruefer = [m for m in PRUEFER if m in vorhanden]
+    if not sucher or not pruefer:
+      sys.exit("Abbruch: keine der eingetragenen KIs ist bei OpenRouter verfuegbar")
 
   winkel = [w.strip() for w in lies("winkel.txt").split("### ")[1:]]
   heute = dt.datetime.now(dt.timezone.utc)
@@ -321,9 +370,11 @@ def main():
   def suche(job):
     m, web, wk = job
     titel, _, txt = wk.partition("\n")
+    if LOKAL:
+      return job, lokale_suche(m, basis, txt.strip())
     return job, chat(m, basis + "\n\nDein Suchwinkel heute: " + txt.strip(), web=web)
 
-  with cf.ThreadPoolExecutor(8) as ex:
+  with cf.ThreadPoolExecutor(1 if LOKAL else 8) as ex:
     for (m, web, wk), (text, c) in ex.map(suche, jobs):
       kosten += c
       titel = wk.partition("\n")[0]
@@ -341,10 +392,10 @@ def main():
   # 2) Seiten holen + pruefen, solange das Lauf-Budget reicht
   auftrag = lies("pruef.txt")
   fertig = []
-  with cf.ThreadPoolExecutor(6) as ex:
+  with cf.ThreadPoolExecutor(2 if LOKAL else 6) as ex:
     laufend = []
     for k in neu:
-      if kosten >= MAX_RUN_USD:
+      if kosten >= MAX_RUN_USD and not LOKAL:
         k["status"] = "nicht geprueft (Lauf-Budget erreicht)"
         fertig.append(k)
         continue

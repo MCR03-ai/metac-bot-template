@@ -1,0 +1,11 @@
+# Minimale SearXNG-Einstellungen: JSON-Ausgabe einschalten (braucht die Lead-Engine), kein Limit fuer localhost.
+use_default_settings: true
+server:
+  secret_key: "bitte-beim-ersten-start-aendern-1f6b2c"
+  limiter: false
+  image_proxy: false
+search:
+  safe_search: 0
+  formats:
+    - html
+    - json

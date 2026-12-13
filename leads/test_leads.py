@@ -39,3 +39,20 @@ antworten = iter([("", 0.0), (antwort, 0.001)])
 L.chat = lambda *a, **k: next(antworten)
 assert L.pruefe({"domain": "acme.io", "name": "Acme"}, ["m1", "m2"], "a")["status"] == "LEAD"
 print("alle Tests ok")
+
+# Lokaler Modus: Suchanfragen -> SearXNG -> LEAD-Zeilen
+L.LOKAL = True
+aufrufe = []
+def fake_chat(model, prompt, **k):
+  aufrufe.append(prompt[:40])
+  if prompt.startswith("Write"):
+    return "1. saas pricing new plans\n- shopify app pricing\nx", 0.0
+  assert "acme.io/pricing" in prompt and "You cannot browse" in prompt
+  return "LEAD: https://acme.io | Acme | $19/mo | https://news.example/x", 0.0
+L.chat = fake_chat
+L.searx = lambda q, seite=1: [{"url": "https://acme.io/pricing", "title": "Acme pricing", "content": "Pro $19/mo"}]
+text, _ = L.lokale_suche("m", "basis", "Angle text")
+assert [x["domain"] for x in L.leads_aus_antwort(text)] == ["acme.io"] and len(aufrufe) == 2, (text, aufrufe)
+L.searx = lambda q, seite=1: []
+assert L.lokale_suche("m", "b", "w") == ("", 0.0)
+print("lokaler Modus ok")
