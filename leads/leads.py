@@ -221,9 +221,13 @@ def pruefe(lead, modell, auftrag):
     lead["status"] = "zu wenig lesbarer Text (evtl. JavaScript-Seite)"
     return lead
   block = "\n\n".join(f"=== SEITE {p} ===\n{t}" for p, t in seiten.items())
-  antwort, c = chat(modell, auftrag + "\n\n" + block, maxt=2500)
+  antwort, c = chat(modell, auftrag + "\n\n" + block, maxt=6000)
   kosten += c
   d = json_aus(antwort)
+  if not d:
+    lead["status"] = "nicht geprueft (Pruef-KI ohne lesbare Antwort)"
+    print(f"  {lead['domain']}: Pruef-KI ohne JSON, Antwort beginnt: {antwort[:160]!r}", flush=True)
+    return lead
   lead["land"], lead["firma"] = str(d.get("land", ""))[:60], str(d.get("firma", ""))[:120]
   lead["preis"], lead["bug_bounty"] = str(d.get("preis", ""))[:160], bool(d.get("bug_bounty"))
   normseiten = {p: norm(t) for p, t in seiten.items()}
@@ -239,6 +243,10 @@ def pruefe(lead, modell, auftrag):
       funde.append({"thema": str(f.get("thema", ""))[:120], "seite_a": pa, "zitat_a": za[:300],
                     "seite_b": pb, "zitat_b": zb[:300], "gewicht": str(f.get("gewicht", ""))[:20]})
   lead["funde"] = funde
+  if not lead["preis"] and re.search(r"[$\u00a3\u20ac]\s?\d|\bUSD\s?\d|\d\s?USD\b", block):
+    lead["preis"] = "Preisangabe im Seitentext (von der Pruef-KI nicht benannt)"
+  print(f"  {lead['domain']}: {len(seiten)} Seiten, Preis={'ja' if lead['preis'] else 'nein'}, "
+        f"Funde roh={len(d.get('funde') or [])}, belegt={len(funde)}, Mails={len(lead['mails'])}", flush=True)
   land = lead["land"].lower()
   if lead["bug_bounty"]:
     lead["status"] = "hat eigenes Bug-Bounty"
@@ -272,7 +280,7 @@ def main():
     sys.exit("Abbruch: keine der eingetragenen KIs ist bei OpenRouter verfuegbar")
 
   winkel = [w.strip() for w in lies("winkel.txt").split("### ")[1:]]
-  heute = dt.datetime.utcnow()
+  heute = dt.datetime.now(dt.timezone.utc)
   start = (heute.toordinal() * WINKEL_JE_LAUF) % len(winkel)
   dran = [winkel[(start + i) % len(winkel)] for i in range(WINKEL_JE_LAUF)]
   gesehen_pfad = f"{D}/gesehen.tsv"
