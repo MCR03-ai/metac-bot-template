@@ -1,0 +1,28 @@
+name: Play-Store-Spaeher (Spur B)
+on:
+  workflow_dispatch: {}
+  schedule:
+    - cron: "41 3 * * *"
+permissions:
+  contents: write
+concurrency:
+  group: lead-engine
+  cancel-in-progress: false
+jobs:
+  play:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - name: Abhaengigkeit
+        run: pip install google-play-scraper==1.2.7 || pip install google-play-scraper
+      - name: Apps suchen und pruefen
+        run: python leads/play.py
+      - name: Ergebnis ins Repo legen
+        run: |
+          git config user.name "lead-engine"
+          git config user.email "actions@users.noreply.github.com"
+          git add leads/out leads/gesehen_play.tsv
+          git diff --cached --quiet || git commit -m "Play-Store-Spaeher: Ergebnis $(date -u +%F)"
+          git pull --rebase --quiet
+          git push
