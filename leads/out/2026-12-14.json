@@ -1,0 +1,70 @@
+{
+ "datum": "2026-12-14",
+ "kosten_usd": 0.115,
+ "leads": [
+  {
+   "domain": "subcloak.com",
+   "name": "Cloak Proxy / Cloak Watch",
+   "preis_hinweis": "$25/yr or $3/mo personal, $5/seat/mo team",
+   "quelle": "https://subcloak.com/pricing",
+   "gefunden_von": [
+    "glm-5.3 [Vergleichsseiten]",
+    "glm-5.3 [Neu in Foren]"
+   ],
+   "seiten": [
+    "/",
+    "/apps/cloak-proxy/alternatives",
+    "/blog/proxyman-vs-charles-vs-http-toolkit-vs-mitmproxy",
+    "/pricing",
+    "/refunds",
+    "/terms"
+   ],
+   "mails": {
+    "hello@subcloak.com": "/",
+    "abuse@subcloak.com": "/terms",
+    "team-support@subcloak.com": "/terms"
+   },
+   "land": "Indien",
+   "firma": "Subcloak (sole proprietorship / Udyam-registered micro enterprise, Bengaluru, Indien)",
+   "preis": "Apps kostenlos; Pentests ab $1,800; Personal Cloud $25/Jahr bzw. $3/Monat",
+   "bug_bounty": false,
+   "funde": [
+    {
+     "thema": "MCP-Server-Werkzeuganzahl",
+     "seite_a": "/blog/proxyman-vs-charles-vs-http-toolkit-vs-mitmproxy",
+     "zitat_a": "a 148-tool MCP server and App Capture for apps that ignore the proxy",
+     "seite_b": "/blog/proxyman-vs-charles-vs-http-toolkit-vs-mitmproxy",
+     "zitat_b": "154 tools, free, read and write",
+     "gewicht": "mittel"
+    },
+    {
+     "thema": "Cloak Watch Free-Feed-Aktualität",
+     "seite_a": "/terms",
+     "zitat_a": "Free users get public data daily, Subcloak incident packs 24 hours after release, and headline incidents immediately.",
+     "seite_b": "/pricing",
+     "zitat_b": "Checks every 15 minutes",
+     "gewicht": "mittel"
+    }
+   ],
+   "status": "LEAD"
+  }
+ ],
+ "ohne_treffer": [
+  {
+   "domain": "jayisaac.io",
+   "status": "Fund, aber keine Kontaktadresse"
+  },
+  {
+   "domain": "equical.tech",
+   "status": "zu wenig lesbarer Text (evtl. JavaScript-Seite)"
+  },
+  {
+   "domain": "back40pos.com",
+   "status": "kein belegter Widerspruch"
+  },
+  {
+   "domain": "textfold.app",
+   "status": "kein belegter Widerspruch"
+  }
+ ]
+}
