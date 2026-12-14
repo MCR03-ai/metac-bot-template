@@ -1,0 +1,677 @@
+{
+ "datum": "2026-12-14",
+ "begriffe": [
+  "taxi",
+  "pos cash register",
+  "inventory",
+  "barcode",
+  "small business",
+  "crm",
+  "sales tracker",
+  "signature",
+  "fax",
+  "business card",
+  "resume builder",
+  "ai chat",
+  "ai photo",
+  "ai avatar",
+  "ai voice",
+  "ai writer",
+  "habit tracker",
+  "budget planner",
+  "expense tracker",
+  "invoice maker",
+  "receipt scanner",
+  "time tracker",
+  "shift planner",
+  "workout planner",
+  "meal planner",
+  "calorie counter",
+  "intermittent fasting",
+  "meditation timer",
+  "sleep sounds",
+  "journal diary",
+  "mood tracker",
+  "period tracker",
+  "baby tracker",
+  "pregnancy tracker",
+  "language flashcards",
+  "vocabulary builder",
+  "chess trainer",
+  "guitar tuner",
+  "piano lessons",
+  "metronome"
+ ],
+ "leads": [
+  {
+   "app_id": "com.wispr.flowapp",
+   "name": "Wispr Flow: AI Voice-to-Text",
+   "entwickler": "Wispr AI, Inc.",
+   "mail": "support@wispr.ai",
+   "website": "https://wisprflow.ai/",
+   "adresse": "",
+   "installs": "1,000,000+",
+   "bewertung": 4.64,
+   "preis": 0,
+   "iap": "$15.00 - $143.99 per item",
+   "genre": "Productivity",
+   "version": "2.9.0",
+   "aktualisiert": "2026-12-09",
+   "link": "https://play.google.com/store/apps/details?id=com.wispr.flowapp",
+   "klagen": [
+    {
+     "datum": "2026-12-13",
+     "sterne": 1,
+     "text": "It is the worst app that you can install on your phone if there was an option of giving negative stars i would have given it the app was not working only it's very bad i did not expect it to be bad I thought it was going to be a very good app but I was wrong",
+     "version": "",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-12-13",
+     "sterne": 1,
+     "text": "Might wanna rethink the pricing and for what you get is nothing.nothing means own nothing. Sadly we all deserve free money, but that's not how the world works. A product that's very buggy by the way. You can get that all for free in an open source app.plenty out there and its private and it runs on my own device and just works. Just need to look for it.Its ok to make money , but not with these non",
+     "version": "2.9.0",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-12-09",
+     "sterne": 1,
+     "text": "muito bugado fiz tudo que pedia no onboarding e não conseguia sair do lugar, sequer ude usar, horrível, e olha que sou dev, se um dev não consegue muitos usuários podem estar sofrendo hard.",
+     "version": "",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-12-09",
+     "sterne": 1,
+     "text": "If I get one of these ads again I'm going to crash out. I use a third-party music app, and because the ads have sound on right when you get them, the music I'm listening to dosen't only pause, but it closes the music app. Please fix this",
+     "version": "",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-12-09",
+     "sterne": 1,
+     "text": "Doesn't work... Fully updated OnePlus 11 Pro. Even if I got it working it just seems to be another battery consuming overlay to my third party Microsoft SwiftKey keyboard. Instead of a replacement for the keyboard. Making this app completely useless.",
+     "version": "",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-12-08",
+     "sterne": 1,
+     "text": "stuck on permit to show on all apps. awful.",
+     "version": "",
+     "antwort_entwickler": false
+    }
+   ],
+   "anzahl_klagen": 6,
+   "unbeantwortet": 6
+  },
+  {
+   "app_id": "com.foyer.merlin",
+   "name": "Merlin AI: AI Chat Assistant",
+   "entwickler": "Merlin AI",
+   "mail": "support@getmerlin.in",
+   "website": "https://www.getmerlin.in",
+   "adresse": "",
+   "installs": "1,000,000+",
+   "bewertung": 3.57,
+   "preis": 0,
+   "iap": "$3.49 - $499.99 per item",
+   "genre": "Productivity",
+   "version": "7.0.9",
+   "aktualisiert": "2026-11-30",
+   "link": "https://play.google.com/store/apps/details?id=com.foyer.merlin",
+   "klagen": [
+    {
+     "datum": "2026-11-29",
+     "sterne": 3,
+     "text": "Issue with the projects. I am able to write or paste the custom intruction but cannot save the instruction. please fixed this.",
+     "version": "7.0.7",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-11-23",
+     "sterne": 1,
+     "text": "Team takes years to fix Bugs (e. G. Login time out) while ignoring reports of new bugs. Unable to do transcript summaries because they now have a character limitation in their query Window. Unusable even for the most basic tasks. It's functionalalitu on the android app is very different theor website claims",
+     "version": "7.0.7",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-11-07",
+     "sterne": 1,
+     "text": "The application does not work correctly and all its results are wrong. I used Claude in the application and all the results were failures and had no connection to the original site. The worst part is that I was subjected to fraud on my credit card and money was stolen from it, with an attempt to renew nine months before the end of the year. The strange thing is that when I stopped the card, they s",
+     "version": "7.0.6",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-11-01",
+     "sterne": 1,
+     "text": "Free ChatGPT is better than this \"AI\". Paid for the worst experience and deeply regrets it.",
+     "version": "7.0.5",
+     "antwort_entwickler": false
+    }
+   ],
+   "anzahl_klagen": 4,
+   "unbeantwortet": 4
+  },
+  {
+   "app_id": "com.mirachat.ai",
+   "name": "Mira - AI Chat & Companion",
+   "entwickler": "MINDZEN AI",
+   "mail": "support@lovemirachat.me",
+   "website": "https://www.lovemirachat.me",
+   "adresse": "",
+   "installs": "500,000+",
+   "bewertung": 4.29,
+   "preis": 0,
+   "iap": "$4.99 - $99.99 per item",
+   "genre": "Entertainment",
+   "version": "1.4.0",
+   "aktualisiert": "2026-12-11",
+   "link": "https://play.google.com/store/apps/details?id=com.mirachat.ai",
+   "klagen": [
+    {
+     "datum": "2026-12-06",
+     "sterne": 1,
+     "text": "you need to get your servers an update. Everything is so slow and the app has crashed 3 times",
+     "version": "1.3.9",
+     "antwort_entwickler": true
+    },
+    {
+     "datum": "2026-12-05",
+     "sterne": 1,
+     "text": "Used to get 30 times to watch ads now 20. . but its been stuck since morning i cant watch the ads for stars. .",
+     "version": "1.3.9",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-12-01",
+     "sterne": 1,
+     "text": "I typed in the wrong year and I couldn't have a chance to change the year and I can't play it now. Whenever ai uninstall the app it still says 'You must be 18 or Older to use Mira', why can't you change the year, is this a glitch or just a problem set by the program itself?",
+     "version": "",
+     "antwort_entwickler": true
+    },
+    {
+     "datum": "2026-11-27",
+     "sterne": 1,
+     "text": "it's a good app with great concepts but lots of bugs. story starts of ok but no matter how much u try2 change it it sticks2the story line 2a point of frustration. I killed myself in1of the stories n the characters kept on going on with the story. they forget alot of things,get things mixed up. when u correct it they always say yes u rite it was like this and that repeats the whole things. theres a",
+     "version": "1.3.8",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-11-26",
+     "sterne": 1,
+     "text": "After a week, the character started glitching—looping back to story a few days ago, then suddenly jump several days into the future, then jump back to the past again. It turned the storyline into a complete, chaotic mess. In the end, I uninstalled it.",
+     "version": "",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-11-24",
+     "sterne": 2,
+     "text": "their AI took a storyline that I had enjoyed and been obsessed with for over a week and turned it so bad and unbelievable that I deleted my account because I was so mad and disappointed. I could often overlook the spotty memory, but this was just out of control. Do better!:",
+     "version": "1.3.6",
+     "antwort_entwickler": true
+    },
+    {
+     "datum": "2026-11-24",
+     "sterne": 1,
+     "text": "I love the app, it's format and all, but I am very disappointed with it. I found a character that I truly enjoy, but now I've had to reset our conversation twice. He forgets the storyline, keeps going in circles with the same characters and problems and won't move the story along. It gets stuck in the same things. So until the memory problem is solved, I'm uninstalling the app.",
+     "version": "1.3.7",
+     "antwort_entwickler": true
+    }
+   ],
+   "anzahl_klagen": 7,
+   "unbeantwortet": 3
+  },
+  {
+   "app_id": "free.faxing.app.machine.fax.documents.from.phone",
+   "name": "FAX FREE™: Send FAX From Phone",
+   "entwickler": "Mobifarm",
+   "mail": "hello@mobifarm.io",
+   "website": "https://www.faxfree.app/",
+   "adresse": "",
+   "installs": "100,000+",
+   "bewertung": 4.14,
+   "preis": 0,
+   "iap": "$5.49 - $79.99 per item",
+   "genre": "Business",
+   "version": "Varies with device",
+   "aktualisiert": "",
+   "link": "https://play.google.com/store/apps/details?id=free.faxing.app.machine.fax.documents.from.phone",
+   "klagen": [
+    {
+     "datum": "2026-11-14",
+     "sterne": 2,
+     "text": "layout is simple to use. but could never get fax to send and seemed to glitch out",
+     "version": "1.1.26",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-10-31",
+     "sterne": 1,
+     "text": "The fax number was busy and could not resend. I will go to Kinko's and get it done. I paid for one time use so if the phone line is busy, too bad for you.",
+     "version": "1.1.26",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-10-31",
+     "sterne": 1,
+     "text": "bull shxx only works thru the iPhone phones only android tablet are phone does not work at all and there's an extra 10$ or more fee",
+     "version": "1.1.26",
+     "antwort_entwickler": false
+    }
+   ],
+   "anzahl_klagen": 3,
+   "unbeantwortet": 3
+  },
+  {
+   "app_id": "com.typeless.mobile",
+   "name": "Typeless: AI Voice Keyboard",
+   "entwickler": "TYPELESS",
+   "mail": "hello@typeless.com",
+   "website": "https://www.typeless.com",
+   "adresse": "",
+   "installs": "500,000+",
+   "bewertung": 4.2,
+   "preis": 0,
+   "iap": "$29.99 - $144.99 per item",
+   "genre": "Productivity",
+   "version": "2.16.0",
+   "aktualisiert": "2026-12-04",
+   "link": "https://play.google.com/store/apps/details?id=com.typeless.mobile",
+   "klagen": [
+    {
+     "datum": "2026-11-23",
+     "sterne": 1,
+     "text": "This used to be one of my favorite voice-to-text apps because of its accuracy and multilingual abilities. However recently, I'm not sure if it's a bug or what, but there have been multiple occasions where, after I speak, it goes into thinking mode and then nothing appears: no words, no reaction, just as if I've not spoken",
+     "version": "2.13.0",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-11-19",
+     "sterne": 1,
+     "text": "There are some bugs that have never appeared before: 1. After I finish speaking, it inexplicably prepends a \"Message\" string to what I said. 2. Sometimes after I finish speaking, instead of typing it directly, it tells me to click so I can copy it to the clipboard, requiring me to manually click copy and then paste it out. Since a certain day, I've been constantly running into these two bugs.",
+     "version": "2.13.0",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-11-19",
+     "sterne": 1,
+     "text": "The latest update seems to have a bug. The bug is when I put the cursor on line 10, the text that is generated through Typeless goes to line 8 or 7, in between the sentence of the content that's in line 8.",
+     "version": "2.13.0",
+     "antwort_entwickler": false
+    }
+   ],
+   "anzahl_klagen": 3,
+   "unbeantwortet": 3
+  },
+  {
+   "app_id": "io.mewtant.pixaiart",
+   "name": "PixAI: AI Anime Art Generator",
+   "entwickler": "Mewtant Inc.",
+   "mail": "inquiries@pixai.art",
+   "website": "https://pixai.art",
+   "adresse": "",
+   "installs": "1,000,000+",
+   "bewertung": 4.23,
+   "preis": 0,
+   "iap": "$0.99 - $599.99 per item",
+   "genre": "Art & Design",
+   "version": "4.27.2",
+   "aktualisiert": "2026-12-12",
+   "link": "https://play.google.com/store/apps/details?id=io.mewtant.pixaiart",
+   "klagen": [
+    {
+     "datum": "2026-12-12",
+     "sterne": 2,
+     "text": "it's broken or bugged..The button to generate doesn't work no matter what I try.",
+     "version": "4.27.2",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-12-07",
+     "sterne": 1,
+     "text": "why are Loras not working? I tried to hit continue to paste it,it doesn't paste it,is the lora system broken?",
+     "version": "4.26.1",
+     "antwort_entwickler": true
+    },
+    {
+     "datum": "2026-12-07",
+     "sterne": 2,
+     "text": "the app is unusable for me, whenever I head to the generate section, nothing loads at all, no matter how long I wait the assets wont load and i cant tap anything. I had to use the one of the website but it feels so clunky so I dont really know what to do, please fix this problem if possible",
+     "version": "4.25.0",
+     "antwort_entwickler": true
+    },
+    {
+     "datum": "2026-11-03",
+     "sterne": 3,
+     "text": "For some reason it's not generating anymore 😭 I've tried everything, I thought it was my wifi but it just genuinely won't load even after a whole hour and says I canceled it when I didn't. Plz fix this, I've wasted so many credits already 😔",
+     "version": "4.25.7",
+     "antwort_entwickler": true
+    },
+    {
+     "datum": "2026-11-02",
+     "sterne": 1,
+     "text": "garbage. garbage. wasted like 30k credits. no refund when it fails to generate an image. gets stuck on loading for hours even though it's literally on HIGH PRIORITY and doesn't generate anything. blames you and says user (you) are the one that canceled the generation when you didn't do anything and it doesn't refund credits it wasted. actual scam. shameless stingy trash. give me back all those cre",
+     "version": "4.25.7",
+     "antwort_entwickler": false
+    }
+   ],
+   "anzahl_klagen": 5,
+   "unbeantwortet": 2
+  },
+  {
+   "app_id": "ai.hazechat.app",
+   "name": "Hazechat- AI Chat & Friends",
+   "entwickler": "Seaart ai",
+   "mail": "Service@hazechat.ai",
+   "website": "",
+   "adresse": "",
+   "installs": "100,000+",
+   "bewertung": 4.13,
+   "preis": 0,
+   "iap": "$0.99 - $299.99 per item",
+   "genre": "Entertainment",
+   "version": "2.0.7.1796699126",
+   "aktualisiert": "2026-12-08",
+   "link": "https://play.google.com/store/apps/details?id=ai.hazechat.app",
+   "klagen": [
+    {
+     "datum": "2026-12-02",
+     "sterne": 1,
+     "text": "rubbish cost to much doesn't work the only thing that works right is them taking your money its a con when it gose down they give you 1000 a day but they no use can't use them because there app don't work and they take whatever you dont use back at the end of every day its a total rip off its always saying fails to send message so you tey again then it sends 2 or 3 times and you pay for every one ",
+     "version": "2.0.6.1796041415",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-11-25",
+     "sterne": 1,
+     "text": "super slow to generate replies and doesn't work half the time",
+     "version": "2.0.5.1795590240",
+     "antwort_entwickler": true
+    },
+    {
+     "datum": "2026-11-20",
+     "sterne": 1,
+     "text": "it won't let me change the memory settings. keeps saying failed try again.",
+     "version": "",
+     "antwort_entwickler": false
+    }
+   ],
+   "anzahl_klagen": 3,
+   "unbeantwortet": 2
+  },
+  {
+   "app_id": "com.hypereact.faxappgp",
+   "name": "Smart Fax: Send Fax from Phone",
+   "entwickler": "Hypereact Limited",
+   "mail": "hypereact.ios@gmail.com",
+   "website": "",
+   "adresse": "",
+   "installs": "100,000+",
+   "bewertung": 4.77,
+   "preis": 0,
+   "iap": "$5.99 - $169.99 per item",
+   "genre": "Business",
+   "version": "1.3.8",
+   "aktualisiert": "2026-12-09",
+   "link": "https://play.google.com/store/apps/details?id=com.hypereact.faxappgp",
+   "klagen": [
+    {
+     "datum": "2026-11-18",
+     "sterne": 2,
+     "text": "paid for subscription and it limited me to 10 pages for the fax and I needed to send 12 pages. Also there is no auto cropping like some other apps",
+     "version": "1.3.6",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-11-03",
+     "sterne": 1,
+     "text": "It doesn't work... This app is deceptive. Half of the faxes I sent weren't received yet they are still charging my credit card for service. There's nothing on the app page which tells you haw to cancel. I'm reporting them to the Better Business Bureau if I don't get my money back and soon.",
+     "version": "1.3.4",
+     "antwort_entwickler": false
+    }
+   ],
+   "anzahl_klagen": 2,
+   "unbeantwortet": 2
+  },
+  {
+   "app_id": "com.innosq.soundtypeai",
+   "name": "SoundType AI - Voice To Text",
+   "entwickler": "Innosquares limited",
+   "mail": "cs@soundtype.ai",
+   "website": "https://soundtype.ai/",
+   "adresse": "",
+   "installs": "1,000,000+",
+   "bewertung": 4.5,
+   "preis": 0,
+   "iap": "$5.99 - $289.99 per item",
+   "genre": "Productivity",
+   "version": "2.2.6",
+   "aktualisiert": "2026-08-23",
+   "link": "https://play.google.com/store/apps/details?id=com.innosq.soundtypeai",
+   "klagen": [
+    {
+     "datum": "2026-12-12",
+     "sterne": 1,
+     "text": "it stopped working now says it's invalid link even though it is valid",
+     "version": "2.2.6",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-11-13",
+     "sterne": 1,
+     "text": "very disappointed with this app, I've been trying to get through to customer service through many emails and I have had no response from your team. I paid for a pro subscription and it still shows as basic and I am unable to transcribe my lessons. so disappointed and would not recommend this app",
+     "version": "2.2.6",
+     "antwort_entwickler": false
+    }
+   ],
+   "anzahl_klagen": 2,
+   "unbeantwortet": 2
+  },
+  {
+   "app_id": "com.bpmobile.ifax.free",
+   "name": "FaxFree: Send Faxes from Phone",
+   "entwickler": "BP Mobile LLC",
+   "mail": "support@bpmobile.com",
+   "website": "https://bpmobile.com",
+   "adresse": "",
+   "installs": "500,000+",
+   "bewertung": 4.27,
+   "preis": 0,
+   "iap": "$4.99 - $59.99 per item",
+   "genre": "Business",
+   "version": "2.11.0",
+   "aktualisiert": "2026-08-12",
+   "link": "https://play.google.com/store/apps/details?id=com.bpmobile.ifax.free",
+   "klagen": [
+    {
+     "datum": "2026-11-29",
+     "sterne": 1,
+     "text": "I paided to send faxes and was never able to send a fax. the page kept freezing. when I pressed the send button.",
+     "version": "2.11.0",
+     "antwort_entwickler": true
+    },
+    {
+     "datum": "2026-11-26",
+     "sterne": 1,
+     "text": "trying to cancel my account and it won't let me",
+     "version": "2.11.0",
+     "antwort_entwickler": true
+    },
+    {
+     "datum": "2026-11-23",
+     "sterne": 1,
+     "text": "no free trial 0 they say 3 days for free but no they charge you $15.99 and now I was charged for 4.99 a week and honestly they won't let me still send it and I paid it is IQ have to spend $15 each time just to send one",
+     "version": "2.11.0",
+     "antwort_entwickler": true
+    },
+    {
+     "datum": "2026-11-22",
+     "sterne": 1,
+     "text": "won't let me cancel subscription",
+     "version": "",
+     "antwort_entwickler": true
+    },
+    {
+     "datum": "2026-11-14",
+     "sterne": 1,
+     "text": "Does not work for me at all!!!!!",
+     "version": "2.11.0",
+     "antwort_entwickler": true
+    },
+    {
+     "datum": "2026-11-10",
+     "sterne": 1,
+     "text": "how do I give zero stars. horrible. I want my money back. does not work. freezes.",
+     "version": "2.11.0",
+     "antwort_entwickler": true
+    },
+    {
+     "datum": "2026-10-31",
+     "sterne": 1,
+     "text": "be very careful. they don't offer promoting anywhere to cancel subscription. You're stuck.",
+     "version": "2.11.0",
+     "antwort_entwickler": true
+    }
+   ],
+   "anzahl_klagen": 7,
+   "unbeantwortet": 0
+  },
+  {
+   "app_id": "biz.faxapp.app",
+   "name": "FAX App: Send Faxes from Phone",
+   "entwickler": "Municorn",
+   "mail": "info@faxapp.biz",
+   "website": "https://comfax.com/",
+   "adresse": "",
+   "installs": "1,000,000+",
+   "bewertung": 4.56,
+   "preis": 0,
+   "iap": "$5.99 - $99.99 per item",
+   "genre": "Business",
+   "version": "3.30.0",
+   "aktualisiert": "2026-10-15",
+   "link": "https://play.google.com/store/apps/details?id=biz.faxapp.app",
+   "klagen": [
+    {
+     "datum": "2026-11-24",
+     "sterne": 1,
+     "text": "terrible it doesnt work plus they charge me every week. I have no way of canceling it",
+     "version": "3.30.0",
+     "antwort_entwickler": true
+    },
+    {
+     "datum": "2026-11-18",
+     "sterne": 1,
+     "text": "Horrible this app not only didn't send my faxes but charged me twice for a premium subscription and this cost me a lot more considering the importance of the document being sent!!!! Super disappointed!!! Won't let me zero stars.",
+     "version": "3.30.0",
+     "antwort_entwickler": true
+    }
+   ],
+   "anzahl_klagen": 2,
+   "unbeantwortet": 0
+  },
+  {
+   "app_id": "com.omni.fax",
+   "name": "Fax Safe: Send Fax from Phone",
+   "entwickler": "Just Omni Technology",
+   "mail": "support@omniailab.com",
+   "website": "https://justomni.io/",
+   "adresse": "",
+   "installs": "5,000+",
+   "bewertung": 4.06,
+   "preis": 0,
+   "iap": "$8.99 - $199.99 per item",
+   "genre": "Business",
+   "version": "1.2.7",
+   "aktualisiert": "2026-12-10",
+   "link": "https://play.google.com/store/apps/details?id=com.omni.fax",
+   "klagen": [
+    {
+     "datum": "2026-12-04",
+     "sterne": 1,
+     "text": "I tried sending two faxes and neither went through. I tried resending them and got the same result. $10 wasted, save yourself the money and try something else this app doesn't work. Your reply doesn't help anything. I went to an actual fax machine and they went right through. Your app doesn't work, and it's all in your app not the receiving end. I just want a refund for your garbage and to move on",
+     "version": "1.2.2",
+     "antwort_entwickler": true
+    },
+    {
+     "datum": "2026-11-12",
+     "sterne": 1,
+     "text": "I would give a zero star if I could. fax has failed 2x to send now. ridiculous the price for something that doesnt work",
+     "version": "1.2.2",
+     "antwort_entwickler": true
+    }
+   ],
+   "anzahl_klagen": 2,
+   "unbeantwortet": 0
+  },
+  {
+   "app_id": "com.pheon",
+   "name": "Dialogue: AI Chat & Companion",
+   "entwickler": "Pheon",
+   "mail": "hello@pheon.com",
+   "website": "https://pheon.com",
+   "adresse": "",
+   "installs": "1,000,000+",
+   "bewertung": 3.34,
+   "preis": 0,
+   "iap": "$4.99 - $299.99 per item",
+   "genre": "Entertainment",
+   "version": "1.169.0",
+   "aktualisiert": "2026-12-08",
+   "link": "https://play.google.com/store/apps/details?id=com.pheon",
+   "klagen": [
+    {
+     "datum": "2026-11-25",
+     "sterne": 1,
+     "text": "Won't let me cancel my subscription. Getting charged for multiple accounts somehow. Total scam. Avoid. Update: Got charged $39.99 again today (11/24/26). This is after it keeps saying my subscription has already been canceled.",
+     "version": "1.163.2",
+     "antwort_entwickler": true
+    },
+    {
+     "datum": "2026-11-13",
+     "sterne": 1,
+     "text": "poor it won't let me create my own ai using my own photos and imagination",
+     "version": "1.165.1",
+     "antwort_entwickler": true
+    }
+   ],
+   "anzahl_klagen": 2,
+   "unbeantwortet": 0
+  },
+  {
+   "app_id": "app.zeely.android",
+   "name": "Zeely: AI Ad Generator",
+   "entwickler": "Zeely, Inc.",
+   "mail": "support@zeely.app",
+   "website": "https://zeely.app/",
+   "adresse": "",
+   "installs": "100,000+",
+   "bewertung": 4.41,
+   "preis": 0,
+   "iap": "$4.99 - $374.99 per item",
+   "genre": "Productivity",
+   "version": "9.1.0",
+   "aktualisiert": "2026-12-11",
+   "link": "https://play.google.com/store/apps/details?id=app.zeely.android",
+   "klagen": [
+    {
+     "datum": "2026-11-16",
+     "sterne": 1,
+     "text": "Doesn't work for travel agents! To even start you have to have a URL for an ad for a product that you want people to buy. So I used my website and fix the picture and edited the text and posted it to Instagram and then I found out that the top part of the text was cut off. \"Five Reasons to Choose\" cut off at the top. AND It only got 52 views but the little video that I created myself in Edits got ",
+     "version": "8.17.0",
+     "antwort_entwickler": true
+    },
+    {
+     "datum": "2026-11-14",
+     "sterne": 1,
+     "text": "This app is garbage. They cap the video ads at 30 seconds making messaging a struggle. The video ads limit you to 320 characters for narration and the call to action feature doesn't work making the entire endeavor a waste of time and money. This app isn't worth 1 cent per month. I probably wouldn't use it if it was free it's so bad. And I did contact customer support and after being tossed around ",
+     "version": "8.17.0",
+     "antwort_entwickler": true
+    }
+   ],
+   "anzahl_klagen": 2,
+   "unbeantwortet": 0
+  }
+ ]
+}
