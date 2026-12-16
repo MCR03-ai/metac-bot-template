@@ -1,0 +1,360 @@
+{
+ "datum": "2026-12-16",
+ "kosten_usd": 0.216,
+ "leads": [
+  {
+   "domain": "zovo.one",
+   "name": "Zovo Pro",
+   "preis_hinweis": "$4.99/mo",
+   "quelle": "https://zovo.one/pricing",
+   "gefunden_von": [
+    "sonar [Browser-Erweiterungen]"
+   ],
+   "seiten": [
+    "/",
+    "/about/michael-lip",
+    "/pricing"
+   ],
+   "mails": {
+    "support@zovo.one": "/pricing"
+   },
+   "land": "",
+   "firma": "autom8 LLC (Zovo brand, developer Michael Lip)",
+   "preis": "Zovo Pro $4.99/Monat oder $99 Lifetime (VS Code: $19 einmalig)",
+   "bug_bounty": false,
+   "funde": [
+    {
+     "thema": "Rückgeltungsgarantie: 30 Tage vs. 14 Tage",
+     "seite_a": "/pricing",
+     "zitat_a": "Instant Chrome Web Store license activation · Works across all devices · 30-day no-questions refund · Secure Stripe checkout shown as BeLikeNative / AUTOM8 LLC.",
+     "seite_b": "/pricing",
+     "zitat_b": "14-day money-back guarantee on Lifetime. Email support@zovo.one within 14 days of purchase for a full refund.",
+     "gewicht": "hoch"
+    },
+    {
+     "thema": "Rückgeltungsgarantie: 30 Tage vs. 14 Tage (Startseite)",
+     "seite_a": "/",
+     "zitat_a": "No account setup needed, backed by a 30-day refund guarantee.",
+     "seite_b": "/",
+     "zitat_b": "Key emailed right after payment · 14-day refund guarantee",
+     "gewicht": "hoch"
+    },
+    {
+     "thema": "Preis von \"Zovo Pro\": $19 einmalig vs. $4.99/Monat",
+     "seite_a": "/pricing",
+     "zitat_a": "× Zovo Pro ($19 once)",
+     "seite_b": "/pricing",
+     "zitat_b": "Zovo Pro, $4.99 a month",
+     "gewicht": "mittel"
+    },
+    {
+     "thema": "Rückgeltungsdauer im FAQ vs. Banner",
+     "seite_a": "/pricing",
+     "zitat_a": "Separately, Lifetime carries our voluntary 14-day money-back guarantee.",
+     "seite_b": "/pricing",
+     "zitat_b": "Compare Zovo Pro ($4.99/mo) and Lifetime ($99 once) for 15 Chrome extensions and the bank statement converter. No account needed. 14-day refund guarantee.",
+     "gewicht": "mittel"
+    }
+   ],
+   "status": "LEAD"
+  },
+  {
+   "domain": "plugthis.ai",
+   "name": "PlugThis",
+   "preis_hinweis": "$99/yr Starter, $199/yr Builder, $799/yr Agency",
+   "quelle": "https://plugthis.ai",
+   "gefunden_von": [
+    "glm-5.3 [Browser-Erweiterungen]"
+   ],
+   "seiten": [
+    "/",
+    "/alternatives",
+    "/docs",
+    "/pricing",
+    "/refund",
+    "/terms"
+   ],
+   "mails": {
+    "support@plugthis.ai": "/terms"
+   },
+   "land": "India",
+   "firma": "Udaya Prakash NA",
+   "preis": "from $99/year",
+   "bug_bounty": false,
+   "funde": [
+    {
+     "thema": "refund length",
+     "seite_a": "/pricing",
+     "zitat_a": "Prices include tax. 7-day refund on any plan.",
+     "seite_b": "/refund",
+     "zitat_b": "We offer a 14-day money-back guarantee on your first subscription payment.",
+     "gewicht": "hoch"
+    },
+    {
+     "thema": "refund eligibility",
+     "seite_a": "/terms",
+     "zitat_a": "Fees are non-refundable except as required by law.",
+     "seite_b": "/pricing",
+     "zitat_b": "Prices include tax. 7-day refund on any plan.",
+     "gewicht": "hoch"
+    },
+    {
+     "thema": "credits/build limits",
+     "seite_a": "/docs",
+     "zitat_a": "Build (1 credit): writes or changes the extension. The credit is used only if the build passes its checks.",
+     "seite_b": "/pricing",
+     "zitat_b": "No per-chat limit and no counter in your way.",
+     "gewicht": "hoch"
+    },
+    {
+     "thema": "sign-in/platform availability",
+     "seite_a": "/terms",
+     "zitat_a": "You sign in using Google authentication only and are responsible for maintaining the confidentiality of your account.",
+     "seite_b": "/docs",
+     "zitat_b": "Sign in with Google or with your email. Free to try — no card needed.",
+     "gewicht": "mittel"
+    }
+   ],
+   "status": "LEAD"
+  },
+  {
+   "domain": "tinystartups.com",
+   "name": "Tiny Startups membership",
+   "preis_hinweis": "£299/year",
+   "quelle": "https://www.tinystartups.com/membership",
+   "gefunden_von": [
+    "sonar [Lifetime-Deals]",
+    "sonar [Lifetime-Deals]"
+   ],
+   "seiten": [
+    "/",
+    "/about",
+    "/alternatives",
+    "/contact",
+    "/privacy",
+    "/terms"
+   ],
+   "mails": {
+    "jr@tinystartups.com": "/terms"
+   },
+   "land": "England and Wales",
+   "firma": "Tiny Startups",
+   "preis": "Skip the queue £29",
+   "bug_bounty": false,
+   "funde": [
+    {
+     "thema": "Skip the queue price",
+     "seite_a": "/terms",
+     "zitat_a": "Skip the queue £99",
+     "seite_b": "/about",
+     "zitat_b": "Skip the queue (£29)",
+     "gewicht": "hoch"
+    }
+   ],
+   "status": "LEAD"
+  },
+  {
+   "domain": "selvesbrowser.com",
+   "name": "Selves",
+   "preis_hinweis": "$6/mo or $48/yr Pro, $99 lifetime",
+   "quelle": "https://selvesbrowser.com",
+   "gefunden_von": [
+    "glm-5.3 [Browser-Erweiterungen]"
+   ],
+   "seiten": [
+    "/",
+    "/alternatives/arc",
+    "/compare",
+    "/refund",
+    "/terms"
+   ],
+   "mails": {
+    "support@selvesbrowser.com": "/"
+   },
+   "land": "",
+   "firma": "Selves (selvesbrowser.com)",
+   "preis": "Selves Pro $48/Jahr; Lifetime $99 einmalig",
+   "bug_bounty": false,
+   "funde": [
+    {
+     "thema": "Lifetime-Lizenz: für immer vs. nur solange das Produkt angeboten wird",
+     "seite_a": "/",
+     "zitat_a": "Pay once and keep Pro forever. No subscription to manage.",
+     "seite_b": "/terms",
+     "zitat_b": "It unlocks Pro permanently, including future updates, on up to 3 computers you use, for as long as Selves is offered.",
+     "gewicht": "mittel"
+    }
+   ],
+   "status": "LEAD"
+  },
+  {
+   "domain": "shotmark.dev",
+   "name": "ShotMark",
+   "preis_hinweis": "$99 one-time Pro, $299 Team, $749 Business",
+   "quelle": "https://shotmark.dev/pricing",
+   "gefunden_von": [
+    "glm-5.3 [Browser-Erweiterungen]"
+   ],
+   "seiten": [
+    "/",
+    "/blog/comparisons/6-modern-bugherd-alternatives-for-agencies",
+    "/changelog/2026-06-30-careers-contact-legal",
+    "/legal/privacy",
+    "/legal/terms",
+    "/pricing"
+   ],
+   "mails": {
+    "hello@shotmark.dev": "/legal/terms"
+   },
+   "land": "USA (Missouri)",
+   "firma": "Mindantic LLC",
+   "preis": "Lifetime-Deal: Pro $99 einmalig, sonst ab $12/Sitz/Monat geplant",
+   "bug_bounty": false,
+   "funde": [
+    {
+     "thema": "Preis pro Sitz",
+     "seite_a": "/blog/comparisons/6-modern-bugherd-alternatives-for-agencies",
+     "zitat_a": "Paid plans launching at $12 per seat per month.",
+     "seite_b": "/pricing",
+     "zitat_b": "$10/Seat/Month for Extra",
+     "gewicht": "hoch"
+    }
+   ],
+   "status": "LEAD"
+  },
+  {
+   "domain": "lemdeals.com",
+   "name": "PitchGround review",
+   "preis_hinweis": "public launch price varies",
+   "quelle": "https://lemdeals.com/reviews/pitchground",
+   "gefunden_von": [
+    "sonar [Lifetime-Deals]"
+   ],
+   "seiten": [
+    "/",
+    "/deals/legal/buyer-terms",
+    "/deals/legal/cookies",
+    "/deals/legal/dmca",
+    "/deals/legal/privacy",
+    "/tools/median-price"
+   ],
+   "mails": {
+    "dmca@lemdeals.com": "/deals/legal/dmca",
+    "privacy@lemdeals.com": "/deals/legal/privacy"
+   },
+   "land": "United Kingdom (England & Wales, UK GDPR, HMRC)",
+   "firma": "Pearl Lemon Ltd (trading as LemDeals / LEM Studio)",
+   "preis": "Einmalzahlungs-Lifetime-Lizenzen, Preis pro Deal, Standard-Rückgabefenster 30 Tage",
+   "bug_bounty": false,
+   "funde": [
+    {
+     "thema": "Was verkauft wird / Eigene Produkte vs. Drittanbieter-SaaS",
+     "seite_a": "/",
+     "zitat_a": "Every tool on the shelf is a LEM Studio product. We support it because we use it.",
+     "seite_b": "/deals/legal/buyer-terms",
+     "zitat_b": "A lifetime licence to a third-party SaaS product, subject to the vendor's own terms",
+     "gewicht": "hoch"
+    }
+   ],
+   "status": "LEAD"
+  }
+ ],
+ "ohne_treffer": [
+  {
+   "domain": "agenticpriming.com",
+   "status": "kein belegter Widerspruch"
+  },
+  {
+   "domain": "tallkeep.com",
+   "status": "kein belegter Widerspruch"
+  },
+  {
+   "domain": "ai-toolbox.co",
+   "status": "Fund, aber keine Kontaktadresse"
+  },
+  {
+   "domain": "chathop.tech",
+   "status": "kein belegter Widerspruch"
+  },
+  {
+   "domain": "addtosheets.com",
+   "status": "kein belegter Widerspruch"
+  },
+  {
+   "domain": "chattomarkdown.com",
+   "status": "zu wenig lesbarer Text (evtl. JavaScript-Seite)"
+  },
+  {
+   "domain": "glippy.dev",
+   "status": "EU/Deutschland (The Netherlands)"
+  },
+  {
+   "domain": "qspace.awehunt.com",
+   "status": "zu wenig lesbarer Text (evtl. JavaScript-Seite)"
+  },
+  {
+   "domain": "molongui.com",
+   "status": "Fund, aber keine Kontaktadresse"
+  },
+  {
+   "domain": "foliovision.com",
+   "status": "EU/Deutschland (Slovakia)"
+  },
+  {
+   "domain": "keepersecurity.com",
+   "status": "hat eigenes Bug-Bounty"
+  },
+  {
+   "domain": "claude.com",
+   "status": "kein belegter Widerspruch"
+  },
+  {
+   "domain": "support.claude.com",
+   "status": "kein Bezahlpreis gefunden"
+  },
+  {
+   "domain": "extmap.com",
+   "status": "EU/Deutschland (Deutschland)"
+  },
+  {
+   "domain": "claude-for.com",
+   "status": "kein belegter Widerspruch"
+  },
+  {
+   "domain": "lifetimetools.it",
+   "status": "EU/Deutschland (Italy)"
+  },
+  {
+   "domain": "aideals.app",
+   "status": "kein belegter Widerspruch"
+  },
+  {
+   "domain": "99signals.com",
+   "status": "kein belegter Widerspruch"
+  },
+  {
+   "domain": "futuretoollab.com",
+   "status": "kein belegter Widerspruch"
+  },
+  {
+   "domain": "desidime.com",
+   "status": "zu wenig lesbarer Text (evtl. JavaScript-Seite)"
+  },
+  {
+   "domain": "theglobeandmail.com",
+   "status": "zu wenig lesbarer Text (evtl. JavaScript-Seite)"
+  },
+  {
+   "domain": "sales-hacking.com",
+   "status": "EU/Deutschland (France)"
+  },
+  {
+   "domain": "crawlcheck.io",
+   "status": "kein belegter Widerspruch"
+  },
+  {
+   "domain": "pandda.com",
+   "status": "zu wenig lesbarer Text (evtl. JavaScript-Seite)"
+  }
+ ]
+}
