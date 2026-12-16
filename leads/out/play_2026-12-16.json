@@ -1,0 +1,437 @@
+{
+ "datum": "2026-12-16",
+ "begriffe": [
+  "running tracker",
+  "cycling",
+  "hiking map",
+  "offline maps",
+  "gps tracker",
+  "speedometer",
+  "car maintenance",
+  "fuel log",
+  "parking",
+  "ev charging",
+  "crypto portfolio",
+  "stock tracker",
+  "loan calculator",
+  "tip calculator",
+  "unit converter",
+  "scientific calculator",
+  "construction",
+  "contractor estimate",
+  "invoice for contractors",
+  "field service",
+  "inspection checklist",
+  "real estate",
+  "property manager",
+  "landlord",
+  "salon booking",
+  "barber",
+  "appointment booking",
+  "clinic",
+  "dental",
+  "pharmacy",
+  "church",
+  "school planner",
+  "homework",
+  "teacher",
+  "tutor",
+  "kids learning",
+  "math practice",
+  "typing tutor",
+  "coding learn",
+  "astronomy"
+ ],
+ "leads": [
+  {
+   "app_id": "com.mywhoosh.whooshgame",
+   "name": "MyWhoosh: Indoor Cycling App",
+   "entwickler": "MY WHOOSH TECHNOLOGY SERVICES L.L.C",
+   "mail": "info@mywhoosh.com",
+   "website": "https://mywhoosh.com/support",
+   "adresse": "",
+   "installs": "1,000,000+",
+   "bewertung": 3.34,
+   "preis": 0,
+   "iap": "$0.99 - $244.99 per item",
+   "genre": "Health & Fitness",
+   "version": "6.4.0",
+   "aktualisiert": "2026-12-03",
+   "link": "https://play.google.com/store/apps/details?id=com.mywhoosh.whooshgame",
+   "klagen": [
+    {
+     "datum": "2026-12-14",
+     "sterne": 1,
+     "text": "crashes very often and keeps enabling the video highlights",
+     "version": "6.4.0",
+     "antwort_entwickler": true
+    },
+    {
+     "datum": "2026-12-09",
+     "sterne": 1,
+     "text": "This app is excellent except for the fact that it constantly crashes. 2 hours in to a ride, crashes for no reason and the ride is closed and you can't resume. this has happened to me at least 3 times and I've used the app only 6 or 7 times. also if you move the app to the background to change your music the ride is stopped as well. this is completely unacceptable for any biking app and I cannot re",
+     "version": "6.4.0",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-12-08",
+     "sterne": 1,
+     "text": "forever crashing. going back to zwift as it works",
+     "version": "6.4.0",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-12-05",
+     "sterne": 2,
+     "text": "I like it, but as other users say it crashes in the middle of a course, no log, no error, nothing, all data lost.",
+     "version": "6.3.0",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-12-04",
+     "sterne": 2,
+     "text": "App freezing during Training sessions but not every time. Very frustrating.",
+     "version": "6.3.0",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-12-03",
+     "sterne": 1,
+     "text": "long loading time. crashes every time. useless app.",
+     "version": "",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-12-01",
+     "sterne": 1,
+     "text": "recurrent Bluetooth issues and crashes",
+     "version": "6.3.0",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-11-28",
+     "sterne": 1,
+     "text": "the app doesn't even lauch for me, it crashes at the start, im not able to start riding (Windows)",
+     "version": "6.3.0",
+     "antwort_entwickler": false
+    }
+   ],
+   "anzahl_klagen": 15,
+   "unbeantwortet": 14
+  },
+  {
+   "app_id": "com.fixdapp.two",
+   "name": "FIXD OBD2 Scanner",
+   "entwickler": "FIXD",
+   "mail": "appsupport@fixdapp.com",
+   "website": "https://www.fixdapp.com",
+   "adresse": "",
+   "installs": "1,000,000+",
+   "bewertung": 4.01,
+   "preis": 0,
+   "iap": "$0.99 - $119.99 per item",
+   "genre": "Auto & Vehicles",
+   "version": "26.26",
+   "aktualisiert": "2026-12-11",
+   "link": "https://play.google.com/store/apps/details?id=com.fixdapp.two",
+   "klagen": [
+    {
+     "datum": "2026-12-14",
+     "sterne": 1,
+     "text": "worked for a while, then inexplicably stopped working. would not connect over Bluetooth to the OBD2 reader. do yourself a favor and get yourself a wired OBD2 reader, 50 bucks from advanced Auto, or if you want one that works through the phone do not get this brand",
+     "version": "",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-12-13",
+     "sterne": 1,
+     "text": "Terrible experience. They lost my order, and they do not tell you that to use it, you need to pay $99.99 a year for service. Do not purchase; buyer beware.",
+     "version": "26.26",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-12-06",
+     "sterne": 1,
+     "text": "They are now forcing you to register your FIXD devices with a $99.00/yr premium membership that you must enroll in to use the device that you already paid for. This enrollment is forced through their mobile app. No enrollment, no device usage. They claim it's a free, one week, trial enrollment that you can cancel at any time. It taps into your Google services wallet. However, it's deceptive. They ",
+     "version": "",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-11-19",
+     "sterne": 1,
+     "text": "don't want this. it doesn't work like they say it foes",
+     "version": "26.22",
+     "antwort_entwickler": false
+    }
+   ],
+   "anzahl_klagen": 4,
+   "unbeantwortet": 4
+  },
+  {
+   "app_id": "com.geotrackpro.gpsphonelocationtracker",
+   "name": "Phone Tracker & GPS Location",
+   "entwickler": "GPS Tracker & Location Tracker & Phone Tracker LAB",
+   "mail": "geotrack360@proton.me",
+   "website": "",
+   "adresse": "",
+   "installs": "1,000,000+",
+   "bewertung": 4.4,
+   "preis": 0,
+   "iap": "$5.99 - $54.99 per item",
+   "genre": "Parenting",
+   "version": "3.0.0",
+   "aktualisiert": "2026-11-26",
+   "link": "https://play.google.com/store/apps/details?id=com.geotrackpro.gpsphonelocationtracker",
+   "klagen": [
+    {
+     "datum": "2026-12-15",
+     "sterne": 1,
+     "text": "i have lost my mobile and i want to trace but this app wants money wow 0 rateing thye just want to by there + why we wants help",
+     "version": "",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-12-13",
+     "sterne": 1,
+     "text": "not working in city area. very very poor service. just westage of money.",
+     "version": "3.0.0",
+     "antwort_entwickler": false
+    }
+   ],
+   "anzahl_klagen": 2,
+   "unbeantwortet": 2
+  },
+  {
+   "app_id": "uk.co.ordnancesurvey.osmaps",
+   "name": "OS Maps: Walk, Hike, Run, Bike",
+   "entwickler": "Ordnance Survey Ltd",
+   "mail": "customerservices@os.uk",
+   "website": "https://shop.ordnancesurvey.co.uk/apps/os-maps-subscriptions/",
+   "adresse": "",
+   "installs": "1,000,000+",
+   "bewertung": 4.01,
+   "preis": 0,
+   "iap": "$0.99 - $49.99 per item",
+   "genre": "Maps & Navigation",
+   "version": "Varies with device",
+   "aktualisiert": "2026-12-15",
+   "link": "https://play.google.com/store/apps/details?id=uk.co.ordnancesurvey.osmaps",
+   "klagen": [
+    {
+     "datum": "2026-12-13",
+     "sterne": 1,
+     "text": "Latest update has resulted in it not working to create routes.",
+     "version": "5.7.3.1475",
+     "antwort_entwickler": true
+    },
+    {
+     "datum": "2026-12-04",
+     "sterne": 1,
+     "text": "the syncing with the watch has been a shambles from the outset. I have had periods when it has linked but recently and earlier weeks when it has not. It has just started working again and that coincides with a software 'upgrade'? to the system. I paid my subscription to include use of the watch so feel I am being robbed Perhaps OS should use a more reliable software writer. Could be a great system",
+     "version": "5.7.2.1474",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-11-20",
+     "sterne": 1,
+     "text": "I have used the app for several years. Now, suddenly, I go to record a route and it doesn't work, just draws straight lines starting from when I have the app open and finishing when I open it again. It follows fine when I am looking and stops the minute I lock the screen. The only option for use of location is \"open when using app\" This is the main thing I pay for. I reached out to OS help and the",
+     "version": "5.7.0.1468",
+     "antwort_entwickler": true
+    }
+   ],
+   "anzahl_klagen": 3,
+   "unbeantwortet": 1
+  },
+  {
+   "app_id": "com.innova.rs2",
+   "name": "RepairSolutions2",
+   "entwickler": "Innova Electronics Corporation",
+   "mail": "support@repairsolutions.com",
+   "website": "https://repairsolutions.com/",
+   "adresse": "",
+   "installs": "1,000,000+",
+   "bewertung": 4.65,
+   "preis": 0,
+   "iap": "$9.99 - $29.99 per item",
+   "genre": "Auto & Vehicles",
+   "version": "2.7.6",
+   "aktualisiert": "2026-12-01",
+   "link": "https://play.google.com/store/apps/details?id=com.innova.rs2",
+   "klagen": [
+    {
+     "datum": "2026-12-14",
+     "sterne": 1,
+     "text": "Does NOT work with android 17. it was a great app, but extremely frustrating. it works on my wife's iPhone and android 10. I've a s25 with android 17. I have to switch phones to make this work",
+     "version": "2.5.1",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-11-15",
+     "sterne": 1,
+     "text": "can't sign in, Google link broken, but of course my email already has an account so i need to sign in through the broken google link.... why do I need an account to use a tool? a serial number okay but to need to sign in everytime is ridiculous and unnecessary...",
+     "version": "2.7.5",
+     "antwort_entwickler": true
+    },
+    {
+     "datum": "2026-11-10",
+     "sterne": 2,
+     "text": "why the hell is clear codes missing?! I rely on this. I paid for this product and its capabilities. if you are removing this, I'll demand a refund.",
+     "version": "",
+     "antwort_entwickler": true
+    }
+   ],
+   "anzahl_klagen": 3,
+   "unbeantwortet": 1
+  },
+  {
+   "app_id": "com.trailbehind.android.gaiagps.pro",
+   "name": "Gaia GPS: Offline Trail Maps",
+   "entwickler": "Outside, Inc.",
+   "mail": "android@gaiagps.com",
+   "website": "http://www.gaiagps.com",
+   "adresse": "",
+   "installs": "1,000,000+",
+   "bewertung": 3.33,
+   "preis": 0,
+   "iap": "$3.99 - $199.99 per item",
+   "genre": "Maps & Navigation",
+   "version": "2026.10",
+   "aktualisiert": "2026-12-03",
+   "link": "https://play.google.com/store/apps/details?id=com.trailbehind.android.gaiagps.pro",
+   "klagen": [
+    {
+     "datum": "2026-12-07",
+     "sterne": 1,
+     "text": "Doesn't sync. Reached out and they won't help me. Dont waste your money! Won't let me download updated map layers even though I have it set to use cellular data. Still never know if a downloaded route will be usable out of service (ya know, when you need a map). Suspect that it only works connected to wifi, which is absurdly stupid for a MAPPING app. Another example of the Outside conglomerate rui",
+     "version": "2026.10",
+     "antwort_entwickler": true
+    },
+    {
+     "datum": "2026-11-04",
+     "sterne": 3,
+     "text": "this app is full of glitches and is generally counter intuitive. Layout and navigating through the app needs improvement. Paying the yearly subscription is borderline not worth it.",
+     "version": "2026.8",
+     "antwort_entwickler": false
+    }
+   ],
+   "anzahl_klagen": 2,
+   "unbeantwortet": 1
+  },
+  {
+   "app_id": "com.loop.packedloop",
+   "name": "Parking Loop",
+   "entwickler": "Loop Games A.S.",
+   "mail": "support@loopgames.net",
+   "website": "https://loopgames.net/",
+   "adresse": "",
+   "installs": "1,000,000+",
+   "bewertung": 4.62,
+   "preis": 0,
+   "iap": "$0.99 - $99.99 per item",
+   "genre": "Puzzle",
+   "version": "751",
+   "aktualisiert": "2026-12-12",
+   "link": "https://play.google.com/store/apps/details?id=com.loop.packedloop",
+   "klagen": [
+    {
+     "datum": "2026-12-14",
+     "sterne": 1,
+     "text": "Stopped working at level 35. Hit a car and cut to a totally black screen. Prior to that is a easy to the level of being pretty boring.",
+     "version": "695",
+     "antwort_entwickler": true
+    },
+    {
+     "datum": "2026-12-06",
+     "sterne": 1,
+     "text": "App runs ads even when I skip. Even worse is when the ad freezes the app and forces me to lose progress. 0 of 5 stars",
+     "version": "617",
+     "antwort_entwickler": false
+    }
+   ],
+   "anzahl_klagen": 2,
+   "unbeantwortet": 1
+  },
+  {
+   "app_id": "com.everlance",
+   "name": "Everlance: Mileage Tracker",
+   "entwickler": "Everlance Mileage Tracker",
+   "mail": "support@everlance.com",
+   "website": "https://www.everlance.com/",
+   "adresse": "",
+   "installs": "1,000,000+",
+   "bewertung": 4.65,
+   "preis": 0,
+   "iap": "$10.99 - $119.99 per item",
+   "genre": "Finance",
+   "version": "5.2.2",
+   "aktualisiert": "2026-12-04",
+   "link": "https://play.google.com/store/apps/details?id=com.everlance",
+   "klagen": [
+    {
+     "datum": "2026-12-09",
+     "sterne": 3,
+     "text": "So I paid for the yearly package I think like $120 or something. I don't like that if you don't open the app every so often it's not going to track your miles. sometimes I forget to open the app cuz I'm out working . doesn't make sense that sometimes you can track orders without the app being open but then sometimes you can't just because I didn't open the app in a few days. It will be great if it",
+     "version": "5.2.2",
+     "antwort_entwickler": true
+    },
+    {
+     "datum": "2026-12-05",
+     "sterne": 2,
+     "text": "I'ave used Everlance for many years. It's always been buggy, but just good enough to keep. I've used the paid subscription for almost two years. The main difference between paid and non paid is that non paid puts a limit on the number of undesignated trips before it stops recording trips altogether. In my experience using the app with three different phones, about 40% of my trips have a problem. E",
+     "version": "5.2.2",
+     "antwort_entwickler": true
+    },
+    {
+     "datum": "2026-12-03",
+     "sterne": 2,
+     "text": "app has a bug on manual trips it doesnt stop it when I stop the trip and it doesnt show the trip in my history until I start another trip then bam it pops back up and it never stopped the trip messing up my books making it look like my trip was 16hrs long please look into this bug you also cant report to customer service as thats locked behind a pay wall who locks customer service behind a dang pa",
+     "version": "5.2.2",
+     "antwort_entwickler": true
+    },
+    {
+     "datum": "2026-11-14",
+     "sterne": 1,
+     "text": "it doesn't work like it used to, it's gone down hill right now adding a trip the app missed",
+     "version": "5.2.2",
+     "antwort_entwickler": true
+    }
+   ],
+   "anzahl_klagen": 4,
+   "unbeantwortet": 0
+  },
+  {
+   "app_id": "onxmaps.offroad",
+   "name": "onX Offroad: Trail Maps & GPS",
+   "entwickler": "onXmaps",
+   "mail": "support@onxmaps.com",
+   "website": "https://www.onxmaps.com/offroad-app",
+   "adresse": "",
+   "installs": "1,000,000+",
+   "bewertung": 4.77,
+   "preis": 0,
+   "iap": "$9.99 - $99.99 per item",
+   "genre": "Maps & Navigation",
+   "version": "26.48.0",
+   "aktualisiert": "2026-12-04",
+   "link": "https://play.google.com/store/apps/details?id=onxmaps.offroad",
+   "klagen": [
+    {
+     "datum": "2026-11-10",
+     "sterne": 2,
+     "text": "Discover brings up random places as far as four hours away when I'm in an area with several trails, sometimes nothing and had to restart app. Navigation frequently crashes the app. A lot of people have Android... maybe look into c#/Maui next time you redesign. One main code base for both. Edit per developer comments: Why would I contact support? Many others reporting the same. Basic functions that",
+     "version": "26.42.0",
+     "antwort_entwickler": true
+    },
+    {
+     "datum": "2026-11-06",
+     "sterne": 1,
+     "text": "Took a year to finally create an account on my phone. Been trying to create an account on a tablet and keep getting error message. Will cancel subscription since it is useless to me.",
+     "version": "26.42.0",
+     "antwort_entwickler": true
+    }
+   ],
+   "anzahl_klagen": 2,
+   "unbeantwortet": 0
+  }
+ ]
+}
