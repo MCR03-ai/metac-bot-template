@@ -1,0 +1,706 @@
+{
+ "datum": "2026-12-17",
+ "begriffe": [
+  "weather radar",
+  "tide",
+  "surf",
+  "ham radio",
+  "bluetooth",
+  "smart home",
+  "security camera",
+  "baby monitor",
+  "dashcam",
+  "drone",
+  "3d printer",
+  "electrician",
+  "plumber",
+  "truck driver",
+  "logbook",
+  "fleet",
+  "delivery driver",
+  "taxi",
+  "pos cash register",
+  "inventory",
+  "barcode",
+  "small business",
+  "crm",
+  "sales tracker",
+  "signature",
+  "fax",
+  "business card",
+  "resume builder",
+  "ai chat",
+  "ai photo",
+  "ai avatar",
+  "ai voice",
+  "ai writer",
+  "habit tracker",
+  "budget planner",
+  "expense tracker",
+  "invoice maker",
+  "receipt scanner",
+  "time tracker",
+  "shift planner"
+ ],
+ "leads": [
+  {
+   "app_id": "bbl.intl.bambulab.com",
+   "name": "Bambu Handy",
+   "entwickler": "Shanghai Lunkuo Technology Co., Ltd",
+   "mail": "swtg@bambulab.com",
+   "website": "https://www.bambulab.com",
+   "adresse": "",
+   "installs": "1,000,000+",
+   "bewertung": 4.33,
+   "preis": 0,
+   "iap": "$0.99 - $9.99 per item",
+   "genre": "Tools",
+   "version": "4.6.1",
+   "aktualisiert": "2026-12-01",
+   "link": "https://play.google.com/store/apps/details?id=bbl.intl.bambulab.com",
+   "klagen": [
+    {
+     "datum": "2026-12-15",
+     "sterne": 1,
+     "text": "It freezes when I click on prepare to print.",
+     "version": "4.6.1",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-12-15",
+     "sterne": 1,
+     "text": "Its constantly crashing, frizzing the screen and I have to restart a couple of times to get it to work",
+     "version": "4.6.1",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-12-14",
+     "sterne": 1,
+     "text": "Trying to upload photos and gallery stuck on one specific folder and cannot go back and select different one. You hit the back arrow, assuming it will take you to the previous folder page, but it takes you back to the preprint menu. I can't contribute to the community and post reviews of my awesome prints. I'd like to NOT reset my settings every time I have to make a review and upload a different ",
+     "version": "4.6.1",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-12-13",
+     "sterne": 1,
+     "text": "Live video feed no longer works. I can use it on my PC, so I know my printer isn't the issue. Just doesn't load on app. It's been a year and issue is hasn't been fixed.",
+     "version": "4.6.1",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-12-11",
+     "sterne": 2,
+     "text": "The app started off very good originally but recently I have noticed more frequent crashing and when I changed the filament color on my AMS system, it does not save. I don't know the reason for this problem but it has now just recently started.",
+     "version": "4.6.1",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-12-10",
+     "sterne": 1,
+     "text": "Freezes 9 out of 10 times within seconds of opening. This app has become completely and utterly unusable.",
+     "version": "4.6.1",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-12-10",
+     "sterne": 1,
+     "text": "google login doesn't work.",
+     "version": "4.6.1",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-12-09",
+     "sterne": 3,
+     "text": "For the last week its impossible to use the app. I select a model press continue and it just freezes. It does this on all models. It does the same after clearing cache and forcing a stop. This use to be such a great app allowing me to print from my phone but now have to go back to the laptop. I really hope its a temporary glitch due to the recent upgrade.",
+     "version": "4.6.1",
+     "antwort_entwickler": false
+    }
+   ],
+   "anzahl_klagen": 30,
+   "unbeantwortet": 30
+  },
+  {
+   "app_id": "com.smartaddx.vicohome",
+   "name": "VicoHome: Smart Home Camera",
+   "entwickler": "VicoTech",
+   "mail": "vicohome.app@gmail.com",
+   "website": "https://www.addx.ai",
+   "adresse": "",
+   "installs": "1,000,000+",
+   "bewertung": 4.35,
+   "preis": 0,
+   "iap": "$0.99 - $999.99 per item",
+   "genre": "Video Players & Editors",
+   "version": "4.8.0",
+   "aktualisiert": "2026-12-03",
+   "link": "https://play.google.com/store/apps/details?id=com.smartaddx.vicohome",
+   "klagen": [
+    {
+     "datum": "2026-12-15",
+     "sterne": 1,
+     "text": "support help sucks, they dont listen to issues. they just say same thing over and over but what they say doesn't work. do not get subscription!!!",
+     "version": "",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-12-14",
+     "sterne": 1,
+     "text": "after 2 years camera I s trash does not work at all what a surprise they want mire $$$ he'll no do nor buy this trash",
+     "version": "4.8.0",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-12-08",
+     "sterne": 1,
+     "text": "So many negatives with this app and CAMERAS. Too many to write here! The least of which is the constant ad for VICO products AFTER I'VE ALREADY PAID FOR THE Cameras whenever the app launches!!!",
+     "version": "4.8.0",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-11-30",
+     "sterne": 1,
+     "text": "the video not working stack then working then stack the video and when u zoom become black",
+     "version": "4.7.0",
+     "antwort_entwickler": true
+    },
+    {
+     "datum": "2026-11-25",
+     "sterne": 2,
+     "text": "usually it works okay but rhe cameras refuse to recognize sd cards forcing you to pay for a subsceiption and when you need them to qork thw app wont load.",
+     "version": "4.8.0",
+     "antwort_entwickler": true
+    },
+    {
+     "datum": "2026-11-20",
+     "sterne": 2,
+     "text": "I swear, if this app does not stop with the pop-up wanting me to sign up for a subscription, I'm going to throw the camera in the trash and buy a different brand. I canceled your AI service months ago for a reason, and you won't stop harassing me. Sometimes I need to see things quickly on my camera, and I have to close out this stupid pop-up every single time I open the app. It's harassment. I pai",
+     "version": "4.7.0",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-11-20",
+     "sterne": 1,
+     "text": "edit: my neighbor left her 2 year old outside ALONE in parking lot. got a motion pic, no vid! 03/2025: when i need to pull futage the app happens to glitch at the extact time frame i needed. 3am attempted mugging on my neighbor, no footage. when my lamp fell over in middle of the night the camera magically turned toward my bed instead of the angle it was set. service came to my apt & left a mess i",
+     "version": "4.1.1",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-11-20",
+     "sterne": 1,
+     "text": "it was good the first year I bought it but don't let your subscription ever run out because the customer service is awful and won't respond. there's also a glitch if you let it run out when you resubscribe you won't get the cloud which is what you paid for... used to be okay but I do not recommend this to anyone. I would have given it a 4 or 5 stars back in the day. sorry vico.. it was good for li",
+     "version": "4.7.0",
+     "antwort_entwickler": false
+    }
+   ],
+   "anzahl_klagen": 17,
+   "unbeantwortet": 12
+  },
+  {
+   "app_id": "com.remoteapps.dashcam.android",
+   "name": "Dash Cam: Dashcam Viewer",
+   "entwickler": "Driving Theory Test LLC",
+   "mail": "contact.dashcamlabs@gmail.com",
+   "website": "https://dashcamlabs.com",
+   "adresse": "",
+   "installs": "100,000+",
+   "bewertung": 4.38,
+   "preis": 0,
+   "iap": "$1.99 - $79.99 per item",
+   "genre": "Auto & Vehicles",
+   "version": "1.1.2",
+   "aktualisiert": "2026-10-28",
+   "link": "https://play.google.com/store/apps/details?id=com.remoteapps.dashcam.android",
+   "klagen": [
+    {
+     "datum": "2026-12-12",
+     "sterne": 1,
+     "text": "won't let me add a camera without paying",
+     "version": "1.1.2",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-12-07",
+     "sterne": 1,
+     "text": "App doesn't sync to camera after paying for lifetime membership. Neither the developer or Google would refund me. Garbage",
+     "version": "1.1.2",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-12-07",
+     "sterne": 1,
+     "text": "app freezes at 'add dashcam'",
+     "version": "1.1.2",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-12-07",
+     "sterne": 1,
+     "text": "Very disappointing customer service. Our household has experienced an unresolved subscription payment issue with this app. Despite repeated attempts to contact the developers, there has been no response or effort to resolve the matter. Ignoring customers who have paid for your service is completely unacceptable. The lack of communication, accountability and customer support is concerning. I would ",
+     "version": "1.1.2",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-12-05",
+     "sterne": 1,
+     "text": "not the blackvue app. freezes when choosing not use the paid features",
+     "version": "",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-11-26",
+     "sterne": 1,
+     "text": "terrible you bugs: only paid app",
+     "version": "1.1.2",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-11-12",
+     "sterne": 1,
+     "text": "its bad, i paid subscription and I won't use it because it's Cutting the videos and freezes camera",
+     "version": "",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-11-12",
+     "sterne": 1,
+     "text": "poor. app crashed so had to go into running apps to close it . tried again then it wanted me to pay to add a cam.",
+     "version": "",
+     "antwort_entwickler": false
+    }
+   ],
+   "anzahl_klagen": 11,
+   "unbeantwortet": 11
+  },
+  {
+   "app_id": "com.roku.rokuhome",
+   "name": "Roku Smart Home",
+   "entwickler": "Roku, Inc. & its affiliates",
+   "mail": "feedback@roku.com",
+   "website": "",
+   "adresse": "",
+   "installs": "1,000,000+",
+   "bewertung": 4.44,
+   "preis": 0,
+   "iap": "$3.99 - $119.99 per item",
+   "genre": "House & Home",
+   "version": "3.8.0.603",
+   "aktualisiert": "2026-09-30",
+   "link": "https://play.google.com/store/apps/details?id=com.roku.rokuhome",
+   "klagen": [
+    {
+     "datum": "2026-12-11",
+     "sterne": 1,
+     "text": "its stuck at 2days ago. otherwise its nice to watch elderly mil",
+     "version": "3.8.0.603",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-12-11",
+     "sterne": 1,
+     "text": "Horrible, app crashes three times then finally stays open just for the picture to be froze then crash about 3 more times then might have live video for a minute before it crashes again, straight trash 🗑️",
+     "version": "3.8.0.603",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-12-03",
+     "sterne": 2,
+     "text": "the system is not working correctly it's been having issues a lot and it's been not connecting like it's supposed to on top of the videos are not working at all so I'm not sure if it's the cameras which I doubt that's the case or it's the service itself but it needs to be fixed ASAP",
+     "version": "3.8.0.603",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-11-28",
+     "sterne": 1,
+     "text": "the WHOLE Roku experience is a ripoff. I paid for a 1 year subscription on a promo, that they now say was a pro rated deal on , I'm assuming, one camera, when neither are working. this is after they tried to charge my debit for a whole new year. soooo crooked.",
+     "version": "3.8.0.603",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-11-25",
+     "sterne": 1,
+     "text": "horrible can't sign in to my network",
+     "version": "",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-11-24",
+     "sterne": 1,
+     "text": "getting really tired of the app not working in critical times. how is it supposed to record something happening when my camera loses connection constantly and no it's not my Internet. thought I had the best of the best when it came to Roku. I try to turn on night vision and oh no connection now. I see someone messing around my car guess what id be better off looking out the window. which I've had ",
+     "version": "3.8.0.603",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-11-21",
+     "sterne": 2,
+     "text": "I pay for the subscriptions monthly, over half the time its only 30 seconds or less clips that don't actually capture the movement that it \"sensed\". The cameras have a downtime between \"catching movement\". One camera completely stopped working out of nowhere. No way to troubleshoot the camera. I also have notifications turned on for all cameras, yet smart home decides when and if it was send the a",
+     "version": "3.8.0.603",
+     "antwort_entwickler": false
+    }
+   ],
+   "anzahl_klagen": 7,
+   "unbeantwortet": 7
+  },
+  {
+   "app_id": "ai.meshy.app",
+   "name": "Meshy AI: 3D Print Model Maker",
+   "entwickler": "Meshy AI",
+   "mail": "support@meshy.ai",
+   "website": "https://www.meshy.ai/",
+   "adresse": "",
+   "installs": "100,000+",
+   "bewertung": 4.36,
+   "preis": 0,
+   "iap": "$19.99 - $479.99 per item",
+   "genre": "Art & Design",
+   "version": "1.5.4",
+   "aktualisiert": "2026-12-16",
+   "link": "https://play.google.com/store/apps/details?id=ai.meshy.app",
+   "klagen": [
+    {
+     "datum": "2026-12-14",
+     "sterne": 1,
+     "text": "most features are behind a paywall. very disappointed to take a picture use my tokens for a model and then stuck with nothing unless I pay 20 dollars a month.",
+     "version": "1.5.4",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-12-12",
+     "sterne": 1,
+     "text": "I have had nothing but issues with designs and I paid for the monthly membership. They dont get the colors right. The prints dont come out right when transferred over. This is horrible.",
+     "version": "1.5.4",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-12-11",
+     "sterne": 1,
+     "text": "Doesn't work as good as a comfy UI workflow.",
+     "version": "",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-12-02",
+     "sterne": 1,
+     "text": "what's the point of the bambulabs link if it doesn't work? they cannot bridge the gap but act like they can. this is not worth it. if you can send these stls directly to bambulabs handy, then it will be worth it. otherwise, I'll just keep using free ai to get this done. as I have, many many times. who uses a cellphone app to have to use a pc anyways.",
+     "version": "1.5.2",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-11-23",
+     "sterne": 1,
+     "text": "this app is not working properly",
+     "version": "",
+     "antwort_entwickler": false
+    }
+   ],
+   "anzahl_klagen": 5,
+   "unbeantwortet": 5
+  },
+  {
+   "app_id": "mobi.lockdown.weather",
+   "name": "Today Weather:Data by NOAA/NWS",
+   "entwickler": "todayweather.co",
+   "mail": "todayweather.co@gmail.com",
+   "website": "https://todayweather.co",
+   "adresse": "",
+   "installs": "1,000,000+",
+   "bewertung": 4.61,
+   "preis": 0,
+   "iap": "$0.99 - $18.99 per item",
+   "genre": "Weather",
+   "version": "Varies with device",
+   "aktualisiert": "2026-12-02",
+   "link": "https://play.google.com/store/apps/details?id=mobi.lockdown.weather",
+   "klagen": [
+    {
+     "datum": "2026-12-07",
+     "sterne": 1,
+     "text": "I paid for this app years ago! Now ads are back and there's no \"restore purchases function!",
+     "version": "2.6.1-5",
+     "antwort_entwickler": true
+    },
+    {
+     "datum": "2026-11-21",
+     "sterne": 3,
+     "text": "This is the best accurate forecast application I ever had and using since 2018. However after last update from Nov 2026 it has a BUG! The location is not updating it remains the last one after app update even if I'm setting the current location. You have to choose the forecast manually from the list of cities I saved. Tested on two different Android phones one has Android OS.13 and other OS.17. Lo",
+     "version": "2.6.1-3",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-11-13",
+     "sterne": 2,
+     "text": "Great app, have been using purchased version for years. The recent update introduced issues with the widgets: resizing it from the default (or a modified) size causes the font, icons, and/or number of days displayed to change. It’s most noticeable in the TW01 widget. Also resizing on the Precipitation text on TW27 does not work. This seems like a beta version. Please increase the functional testin",
+     "version": "2.6.0-2",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-11-12",
+     "sterne": 3,
+     "text": "I've been changing different weather provider's, but the forecast is way off. Showing near freezing temperatures, while in reality it's far up, southern winds are forecasted on local mainstream TV stations. I am definitely ending my subscription.",
+     "version": "2.6.0-2",
+     "antwort_entwickler": true
+    },
+    {
+     "datum": "2026-11-05",
+     "sterne": 3,
+     "text": "Sort of OK. Can pull data from my government's weather site. Refresh is NOT working well. It shows message 'refressing' but daily time us not moving forward. Needs widget combining daily AND weekly forecast as Weawow has.",
+     "version": "",
+     "antwort_entwickler": true
+    },
+    {
+     "datum": "2026-11-02",
+     "sterne": 3,
+     "text": "There's a bug after the latest wearOS update that the \"Precipitation Comp\" is no longer working.",
+     "version": "1.0.3-1",
+     "antwort_entwickler": false
+    }
+   ],
+   "anzahl_klagen": 6,
+   "unbeantwortet": 3
+  },
+  {
+   "app_id": "com.remoteapps.smartlife.android",
+   "name": "Smart Home - Life Control",
+   "entwickler": "Driving Theory Test LLC",
+   "mail": "drivingtheorytestllc@gmail.com",
+   "website": "https://koticonnect.com",
+   "adresse": "",
+   "installs": "500,000+",
+   "bewertung": 4.5,
+   "preis": 0,
+   "iap": "$2.99 - $119.99 per item",
+   "genre": "Tools",
+   "version": "1.2",
+   "aktualisiert": "2026-12-08",
+   "link": "https://play.google.com/store/apps/details?id=com.remoteapps.smartlife.android",
+   "klagen": [
+    {
+     "datum": "2026-12-07",
+     "sterne": 1,
+     "text": "Opens to connection screen and freezes. can't login or do anything for that matter.",
+     "version": "1.2",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-11-23",
+     "sterne": 1,
+     "text": "Very Disappointing Experience – $70 Wasted I purchased this app for my robotic vacuum cleaner and paid $70, expecting it to work properly. Unfortunately, the app is not working at all. I have contacted the company several times by email, but they have failed to respond or provide any support. I have now lodged a dispute with my bank to try to recover my money. It is extremely disappointing to pay ",
+     "version": "1.2",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-11-13",
+     "sterne": 1,
+     "text": "I paid for a year subscription in order to access all of their \"premium\" features. This App NEVER worked. I could not even add a light bulb I knew to be compatible. I immediately contacted the company asking for help. Nothing. 4 times I have begged for help or a refund. All I got was an email that someone would contact me real soon.. I would give this ZERO STARS if i could.",
+     "version": "1.2",
+     "antwort_entwickler": false
+    }
+   ],
+   "anzahl_klagen": 3,
+   "unbeantwortet": 3
+  },
+  {
+   "app_id": "com.basevelocity.radarscope",
+   "name": "RadarScope",
+   "entwickler": "Telvent DTN, LLC",
+   "mail": "radarscope@dtn.com",
+   "website": "http://radarscope.app",
+   "adresse": "",
+   "installs": "100,000+",
+   "bewertung": 3.95,
+   "preis": 9.99,
+   "iap": "$0.99 - $99.99 per item",
+   "genre": "Weather",
+   "version": "Varies with device",
+   "aktualisiert": "2026-12-09",
+   "link": "https://play.google.com/store/apps/details?id=com.basevelocity.radarscope",
+   "klagen": [
+    {
+     "datum": "2026-12-03",
+     "sterne": 1,
+     "text": "not working at all.no refund on Google play",
+     "version": "5.7.1",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-11-23",
+     "sterne": 2,
+     "text": "Great app, unfortunately everything about it is super outdated. This feels like it's stuck in 2012. For this price and especially the pro subscription it should be a lot more intuitive, faster, and smoother experience. A complete overhaul is needed",
+     "version": "5.7.1",
+     "antwort_entwickler": false
+    }
+   ],
+   "anzahl_klagen": 2,
+   "unbeantwortet": 2
+  },
+  {
+   "app_id": "com.trydriver.driver",
+   "name": "Driver: Dash Cam & Trip Log",
+   "entwickler": "Driver Technologies Inc.",
+   "mail": "info@trydriver.com",
+   "website": "https://www.trydriver.com",
+   "adresse": "",
+   "installs": "1,000,000+",
+   "bewertung": 4.44,
+   "preis": 0,
+   "iap": "$0.99 - $94.99 per item",
+   "genre": "Maps & Navigation",
+   "version": "Varies with device",
+   "aktualisiert": "2026-12-08",
+   "link": "https://play.google.com/store/apps/details?id=com.trydriver.driver",
+   "klagen": [
+    {
+     "datum": "2026-12-15",
+     "sterne": 2,
+     "text": "Excellent idea, but mobile overheats while recording. it doesn't sync to server",
+     "version": "7.1.7",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-11-28",
+     "sterne": 1,
+     "text": "Does not work with external camera",
+     "version": "7.1.6",
+     "antwort_entwickler": false
+    }
+   ],
+   "anzahl_klagen": 2,
+   "unbeantwortet": 2
+  },
+  {
+   "app_id": "ai.holymolly.tripo3daimodel",
+   "name": "Tripo - AI 3D Model Generator",
+   "entwickler": "Tripo AI",
+   "mail": "contact@holymolly.ai",
+   "website": "https://gf7f3c9fa.app-ads-txt.com",
+   "adresse": "",
+   "installs": "1,000,000+",
+   "bewertung": 4.23,
+   "preis": 0,
+   "iap": "$4.99 - $849.99 per item",
+   "genre": "Art & Design",
+   "version": "2.10.0",
+   "aktualisiert": "2026-12-11",
+   "link": "https://play.google.com/store/apps/details?id=ai.holymolly.tripo3daimodel",
+   "klagen": [
+    {
+     "datum": "2026-12-05",
+     "sterne": 2,
+     "text": "the thing I don't like about this app is that it's a credit wanter. I really wanna export it but it doesn't let me but it's not by glitch.",
+     "version": "",
+     "antwort_entwickler": false
+    },
+    {
+     "datum": "2026-11-30",
+     "sterne": 1,
+     "text": "the app was pretty much not good because In order you want to make the 4 picture it requires you to pay a Subscription first before proceeding further. which is now I'm stuck with Useless option to get. I hope you fix the option of adding front and back and left and right and make it free so I could make a free model easier.",
+     "version": "2.7.0",
+     "antwort_entwickler": false
+    }
+   ],
+   "anzahl_klagen": 2,
+   "unbeantwortet": 2
+  },
+  {
+   "app_id": "com.makeevapps.findmylostdevice",
+   "name": "Find My Bluetooth Device",
+   "entwickler": "MakeevApps s.r.o.",
+   "mail": "find.my.bluetooth.device@gmail.com",
+   "website": "https://makeevapps.com/",
+   "adresse": "",
+   "installs": "1,000,000+",
+   "bewertung": 4.6,
+   "preis": 0,
+   "iap": "$2.49 - $29.99 per item",
+   "genre": "Tools",
+   "version": "1.4.3",
+   "aktualisiert": "2026-07-24",
+   "link": "https://play.google.com/store/apps/details?id=com.makeevapps.findmylostdevice",
+   "klagen": [
+    {
+     "datum": "2026-11-18",
+     "sterne": 1,
+     "text": "Won't work, plus subscription is not refundable. A scam.",
+     "version": "",
+     "antwort_entwickler": true
+    },
+    {
+     "datum": "2026-11-09",
+     "sterne": 3,
+     "text": "it actually worked! lost my ear bud at csu and it really worked this is incredible. it used to be free but now you have to pay a subscription still probably works.",
+     "version": "1.4.3",
+     "antwort_entwickler": true
+    }
+   ],
+   "anzahl_klagen": 2,
+   "unbeantwortet": 0
+  },
+  {
+   "app_id": "com.vtech.app.plus",
+   "name": "MyVTech Baby Plus",
+   "entwickler": "VTech Communications, Inc.",
+   "mail": "support@vtechphones.com",
+   "website": "https://www.vtechphones.com/support/contact-us",
+   "adresse": "",
+   "installs": "100,000+",
+   "bewertung": 4.62,
+   "preis": 0,
+   "iap": "$2.49 - $199.99 per item",
+   "genre": "Lifestyle",
+   "version": "2.79.2",
+   "aktualisiert": "2026-12-09",
+   "link": "https://play.google.com/store/apps/details?id=com.vtech.app.plus",
+   "klagen": [
+    {
+     "datum": "2026-12-02",
+     "sterne": 3,
+     "text": "I used My tech Baby Pro with a previous monitor and had no problems. This app on the other hand is so painfully slow and multiple times I've been stuck on the initial loading screen and can't even access the apps functions.",
+     "version": "2.79.2",
+     "antwort_entwickler": true
+    },
+    {
+     "datum": "2026-11-10",
+     "sterne": 3,
+     "text": "kinda unreliable as an app it won't load into the app alot of the times I try to open it... otherwise decent.",
+     "version": "2.75.16",
+     "antwort_entwickler": true
+    }
+   ],
+   "anzahl_klagen": 2,
+   "unbeantwortet": 0
+  },
+  {
+   "app_id": "com.truckersreport.hammer",
+   "name": "Hammer: Truck GPS & Maps",
+   "entwickler": "TruckersReport.com",
+   "mail": "support@hammerapp.com",
+   "website": "https://hammerapp.com/",
+   "adresse": "",
+   "installs": "1,000,000+",
+   "bewertung": 4.66,
+   "preis": 0,
+   "iap": "$2.99 - $199.99 per item",
+   "genre": "Maps & Navigation",
+   "version": "2.41.0",
+   "aktualisiert": "2026-12-14",
+   "link": "https://play.google.com/store/apps/details?id=com.truckersreport.hammer",
+   "klagen": [
+    {
+     "datum": "2026-12-05",
+     "sterne": 2,
+     "text": "I can't believe how bad this app has gotten. I've been subscribed for this whole year and the last 4 to 5 months have been frustrating. terrible routing all around. I'll be 10 min away and hammer will give me a route that takes 34 min. I'll be 40 min away and hammer will give me 1hr and 23 min. I'll check my subscription and see that it's active and for sure it is. by now I could have bought a tru",
+     "version": "2.41.0",
+     "antwort_entwickler": true
+    },
+    {
+     "datum": "2026-11-19",
+     "sterne": 1,
+     "text": "I have my location turned of for the app, im paying for the app, whether full signal or no signal, the routing lacks so far behind that im missing my turns, sometimes by 2-3 blocks by time routing catches up to me. not just a once in awhile glitch, it happens daily. im in a semi with a 53' reefer, i can't just \"turn around\" constantly. 🤬",
+     "version": "",
+     "antwort_entwickler": true
+    }
+   ],
+   "anzahl_klagen": 2,
+   "unbeantwortet": 0
+  }
+ ]
+}
