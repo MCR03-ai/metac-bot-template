@@ -153,7 +153,7 @@ MAIL_RE = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[A-Z
 
 def mails_aus(html):
   funde = set(MAIL_RE.findall(urllib.parse.unquote(" ".join(re.findall(r'mailto:([^"\'?>\s]+)', html)))))
-  for h in re.findall(r'data-cfemail="([0-9a-fA-F]+)"', html) + re.findall(r"email-protection#([0-9a-fA-F]+)", html):
+  for h in re.findall(r'data-cfemail=["\']?([0-9a-fA-F]+)', html) + re.findall(r"email-protection#([0-9a-fA-F]+)", html):
     funde.update(MAIL_RE.findall(cf_mail(h)))
   roh = re.sub(r"(?s)<(script|style|noscript|svg).*?</\1>", " ", html)
   funde.update(MAIL_RE.findall(re.sub(r"<[^>]+>", " ", roh)))
@@ -175,7 +175,7 @@ def text_aus(html):
 def links_aus(html, basis):
   host = urllib.parse.urlparse(basis).netloc.replace("www.", "")
   gefunden = {}
-  for href in re.findall(r'href="([^"#]+)"', html):
+  for href in re.findall(r'href\s*=\s*["\']?([^"\'\s>#]+)', html):  # auch href='..' und href=/pricing (minifiziertes HTML)
     u = urllib.parse.urljoin(basis, href).split("?")[0]
     p = urllib.parse.urlparse(u)
     if p.scheme not in ("http", "https") or p.netloc.replace("www.", "") != host:
@@ -273,6 +273,26 @@ def sammle_seiten(dom):
   return seiten, mails
 
 
+LAUNCH_SEITEN = ("tinylaunch.", "uneed.", "fazier.", "microlaunch.", "peerlist.", "betalist.", "producthunt.",
+                 "indiehackers.", "devhunt.", "launchingnext.", "saashub.", "appsumo.")
+
+
+def launch_text(lead):
+  """Text der Launch-Seite, auf der die Firma gefunden wurde (nur der Teil um den Produktnamen). (name, text) oder None."""
+  q = (lead.get("quelle") or "").strip(" <>()[]")
+  if not q.startswith("http") or not any(k in q for k in LAUNCH_SEITEN):
+    return None
+  html, _ = hole(q, groesse=600_000)
+  t = text_aus(html)
+  name = (lead.get("name") or "").strip()
+  i = t.lower().find(name.lower()) if len(name) >= 3 else -1
+  if i < 0 and lead["domain"].split(".")[0] in t.lower():
+    i = t.lower().find(lead["domain"].split(".")[0])
+  if i < 0 or len(t) < 200:
+    return None
+  return "launch:" + domain_von(q), t[max(0, i - 500):i + 3500]
+
+
 def pruefe(lead, modell, auftrag):
   """KI sucht Widersprueche; danach werden beide Zitate gegen den echten Seitentext geprueft."""
   global kosten
@@ -283,6 +303,10 @@ def pruefe(lead, modell, auftrag):
   if len(seiten) < 2:
     lead["status"] = "zu wenig lesbarer Text (evtl. JavaScript-Seite)"
     return lead
+  launch = launch_text(lead)  # Launch-Texte sind oft aelter als die Website: ergiebigste Widerspruchsquelle
+  if launch:
+    seiten[launch[0]] = launch[1]
+    lead["seiten"] = sorted(seiten)
   block = "\n\n".join(f"=== SEITE {p} ===\n{t}" for p, t in seiten.items())
   d, antwort = {}, ""
   for m in (modell if isinstance(modell, (list, tuple)) else [modell])[:2]:  # leere Antwort -> naechste Pruef-KI

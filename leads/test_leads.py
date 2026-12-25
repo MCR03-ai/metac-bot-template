@@ -38,6 +38,13 @@ assert L.json_aus("") == {} and L.json_aus("kein json") == {}
 antworten = iter([("", 0.0), (antwort, 0.001)])
 L.chat = lambda *a, **k: next(antworten)
 assert L.pruefe({"domain": "acme.io", "name": "Acme"}, ["m1", "m2"], "a")["status"] == "LEAD"
+# Links mit einfachen Anfuehrungszeichen und ohne (minifiziertes HTML)
+assert L.links_aus("<a href='/pricing'>P</a><a href=/terms>T</a><a class=x href=/faq?y>F</a>", "https://acme.io/") == ["https://acme.io/pricing", "https://acme.io/faq", "https://acme.io/terms"], L.links_aus("<a href='/pricing'>P</a><a href=/terms>T</a><a class=x href=/faq?y>F</a>", "https://acme.io/")
+assert L.mails_aus("<span data-cfemail=cdbeb8bdbda2bfb98db4a2aba1b8a8a3b9e3aea2a0></span>") == ["support@yofluent.com"]
+# Launch-Text wird als eigene Seite mitgeprueft
+L.hole = lambda u, groesse=0: ("<p>" + "x " * 200 + "Acme Pro launch offer: 50 free entries, then $249/year. " + "y " * 200 + "</p>", u)
+assert L.launch_text({"domain": "acme.io", "name": "Acme Pro", "quelle": "https://www.tinylaunch.com/launch/123"})[0] == "launch:tinylaunch.com"
+assert L.launch_text({"domain": "acme.io", "name": "Acme Pro", "quelle": "https://news.example.com/x"}) is None
 print("alle Tests ok")
 
 # Lokaler Modus: Suchanfragen -> SearXNG -> LEAD-Zeilen
