@@ -16,6 +16,7 @@ TAGE = int(os.environ.get("REVIEW_TAGE", "45"))
 MIN_KLAGEN = int(os.environ.get("MIN_KLAGEN", "2"))
 MAX_APPS = int(os.environ.get("MAX_APPS", "400"))
 SUCHEN_JE_LAUF = int(os.environ.get("SUCHEN_JE_LAUF", "40"))
+NEU_PRUEFEN_TAGE = int(os.environ.get("NEU_PRUEFEN_TAGE", "30"))
 MIN_INSTALLS, MAX_INSTALLS = 1_000, 1_000_000
 
 FEHLER = re.compile(
@@ -57,7 +58,19 @@ def lade_gesehen():
   pfad = f"{D}/gesehen_play.tsv"
   if not os.path.exists(pfad):
     return pfad, set()
-  return pfad, {z.split("\t")[0] for z in open(pfad, encoding="utf-8") if z.strip()}
+  # Apps mit zu wenigen Fehler-Bewertungen nach NEU_PRUEFEN_TAGE erneut pruefen (Bewertungen kommen nach),
+  # alles andere (kein Umsatz, EU, zu gross/klein, schon Lead) bleibt dauerhaft abgelegt.
+  grenze = (heute() - dt.timedelta(days=NEU_PRUEFEN_TAGE)).strftime("%Y-%m-%d")
+  gesehen = {}
+  for z in open(pfad, encoding="utf-8"):
+    t = z.rstrip("\n").split("\t")
+    if not t or not t[0]:
+      continue
+    alt_und_wenig = len(t) >= 3 and t[2].startswith("nur ") and t[1] < grenze
+    if alt_und_wenig and t[0] not in gesehen:
+      continue
+    gesehen[t[0]] = alt_und_wenig
+  return pfad, {i for i, alt in gesehen.items() if not alt}
 
 
 def ruhig(f, *a, **k):

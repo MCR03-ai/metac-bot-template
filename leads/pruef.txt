@@ -6,6 +6,7 @@ Rules:
 - Only real contradictions between two statements on two different pages, or two clearly conflicting statements on one page. No style opinions, no typos, no missing information, no competitor claims.
 - Both quotes must be copied EXACTLY, character for character, from the page text (10 to 200 characters each). They will be checked by a program; a quote that is not found verbatim is thrown away.
 - If you are not sure, leave it out. An empty list is a good answer.
+- A page named "launch:<site>" is the company's own text on a launch directory. Contradictions between it and the company's website count (e.g. a different price, free tier or trial), because buyers read both. Use "launch:<site>" as the path.
 
 Also extract: the company or legal entity name, the country it is based in (from terms, privacy, footer, address, governing law), its paid price in one short phrase, and whether the site mentions its own bug bounty or paid vulnerability reward program.
 
